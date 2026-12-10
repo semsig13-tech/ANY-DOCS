@@ -6,6 +6,12 @@ on:
     paths:
       - ".github/workflows/analyze-export.yml"
       - "scripts/analyze_export.py"
+      - "*.docx"
+      - "*.pdf"
+      - "*.png"
+      - "**/*.docx"
+      - "**/*.pdf"
+      - "**/*.png"
 
 permissions:
   contents: write
@@ -30,6 +36,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Report is unchanged."
           else
-            git commit -m "Add source document analysis report"
+            git commit -m "Refresh source document analysis report"
             git push
           fi
