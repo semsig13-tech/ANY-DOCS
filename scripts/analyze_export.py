@@ -21,7 +21,7 @@ for p in Path(".").glob("*.docx"):
         paragraphs=[text_of(x) for x in root.xpath(".//w:p",namespaces=NS)]
         media=[n for n in names if n.startswith("word/media/")]
         bookmarks=root.xpath(".//w:bookmarkStart",namespaces=NS)
-        block_ids=sorted(set(re.findall(r"\\^[A-Za-z0-9_-]+","\\n".join(paragraphs))))
+        block_ids=sorted(set(re.findall(r"\^[A-Za-z0-9_-]+","\n".join(paragraphs))))
         lines += [f"## DOCX: {p.name}","",
         f"- Размер: {p.stat().st_size} байт",
         f"- Абзацев: {len(paragraphs)}; таблиц: {len(tables)}",
@@ -48,9 +48,9 @@ for p in Path(".").glob("*.pdf"):
         t=page.get_text("text"); n=len(page.get_images(full=True)); total+=n; full.append(t)
         lines.append(f"| {i+1} | {len(t)} | {n} |")
     lines += ["",f"- Всего вхождений изображений на страницах: {total}","","### Фрагменты текстового слоя PDF",""]
-    lines += [f"- Страница {i+1}: {re.sub(r'\\s+',' ',t)[:220]}" for i,t in enumerate(full) if t.strip()][:15]+[""]
+    lines += [f"- Страница {i+1}: {re.sub(r'\s+',' ',t)[:220]}" for i,t in enumerate(full) if t.strip()][:15]+[""]
     if docx:
-        words=[w for w in re.findall(r"\\w+",docx[0][0].lower()) if len(w)>3]
+        words=[w for w in re.findall(r"\w+",docx[0][0].lower()) if len(w)>3]
         pdftext=" ".join(full).lower()
         matched=sum(w in pdftext for w in words)
         lines += ["### Сопоставление DOCX/PDF","",f"- Слова из DOCX, найденные в текстовом слое PDF: {matched}/{len(words)} (грубая метрика, не проверка визуального совпадения).",""]
@@ -62,5 +62,5 @@ lines += ["## Как читать результаты","",
 "- Наличие файла в word/media само по себе не доказывает корректное отображение картинки.",
 "- Количество и XML-свойства таблиц помогают найти объединения и несоответствие сетки; для точной оценки вёрстки потребуется рендер страниц.",
 "- Закладки Word и видимые текстовые ID проверяются отдельно.",""]
-Path("ANALYSIS.md").write_text("\\n".join(lines),encoding="utf-8")
+Path("ANALYSIS.md").write_text("\n".join(lines),encoding="utf-8")
 print("ANALYSIS.md created")
