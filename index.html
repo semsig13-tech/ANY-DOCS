@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Конструктор документации Smart-платформы TEL</title>
+<meta name="description" content="Сборка PDF-документа из разделов портала TDOC под роль пользователя Smart-платформы TEL">
+<link rel="preload" href="vendor/fonts/Carlito-Regular.ui.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-mark">Таврида Электрик</span>
+      <span class="brand-title">Конструктор документации Smart-платформы TEL</span>
+    </div>
+    <div class="topbar-upd">
+      <span class="brand-src" id="snapInfo">Загрузка сведений о выгрузке…</span>
+      <button class="btn btn-sm" id="updBtn" type="button"><span class="upd-dot" id="updDot" hidden></span>Проверить обновления TDOC</button>
+    </div>
+  </div>
+</header>
+
+<nav class="stepper" aria-label="Шаги">
+  <ol class="stepper-list">
+    <li><button class="step-btn" data-step="1" aria-current="step"><span class="step-no">1</span><span class="step-text"><span class="step-name">Кто Вы?</span><span class="step-state" id="st1">Выберите роль</span></span></button></li>
+    <li><button class="step-btn" data-step="2" disabled><span class="step-no">2</span><span class="step-text"><span class="step-name">Выберите разделы</span><span class="step-state" id="st2">—</span></span></button></li>
+    <li><button class="step-btn" data-step="3" disabled><span class="step-no">3</span><span class="step-text"><span class="step-name">Задать вопрос</span><span class="step-state" id="st3">Необязательно</span></span></button></li>
+  </ol>
+</nav>
+
+<div class="layout">
+  <main id="main" class="main" tabindex="-1">
+    <div id="loadState" class="state-panel" role="status">
+      <div class="skeleton skeleton-heading"></div>
+      <div class="role-grid">
+        <div class="skeleton sk-card"></div><div class="skeleton sk-card"></div><div class="skeleton sk-card"></div>
+        <div class="skeleton sk-card"></div><div class="skeleton sk-card"></div><div class="skeleton sk-card"></div>
+      </div>
+      <p class="muted">Загрузка онтологии и манифеста TDOC…</p>
+    </div>
+
+    <section id="step1" class="step" hidden aria-labelledby="h1">
+      <div class="step-head">
+        <h1 id="h1">Кто Вы?</h1>
+        <p class="lead">Выберите роль — приложение покажет разделы TDOC, которые относятся к вашим задачам, и предложит ключевые для документа.</p>
+      </div>
+      <div id="roleGrid" class="role-grid" role="radiogroup" aria-label="Роль пользователя"></div>
+      <div class="step-foot">
+        <button class="btn btn-primary" id="toStep2" disabled>Далее: выбрать разделы</button>
+      </div>
+    </section>
+
+    <section id="step2" class="step" hidden aria-labelledby="h2">
+      <div class="step-head">
+        <h2 id="h2" class="h-page">Выберите разделы</h2>
+        <p class="lead" id="step2Lead"></p>
+      </div>
+      <div class="toolbar">
+        <div class="appseg" id="fA" hidden><span class="field-label appseg-label" id="fALabel">Применение</span><div class="seg" role="radiogroup" aria-labelledby="fALabel"></div></div>
+        <div class="quick" role="group" aria-label="Быстрый выбор">
+          <button class="chip" data-quick="3">Только ключевые</button>
+          <button class="chip" data-quick="2">Ключевые и рекомендуемые</button>
+          <button class="chip" data-quick="1">Все доступные</button>
+          <button class="chip" data-quick="0">Снять всё</button>
+        </div>
+        <div class="filters">
+          <label class="field field-grow"><span class="sr-only">Фильтр по названию</span>
+            <input type="search" id="fText" placeholder="Фильтр по названию раздела или коду" autocomplete="off"></label>
+          <label class="field"><span class="field-label">Этап</span><select id="fE"></select></label>
+          <label class="field"><span class="field-label">Тип содержания</span><select id="fT"></select></label>
+          <label class="field"><span class="field-label">Функция</span><select id="fF"></select></label>
+          <label class="field"><span class="field-label">Релевантность</span><select id="fR">
+            <option value="">Любая</option><option value="3">Ключевые</option><option value="2">Рекомендуемые</option><option value="1">Справочные</option></select></label>
+        </div>
+        <div class="tree-meta">
+          <span id="filterInfo" class="muted"></span>
+          <span class="tree-meta-actions">
+            <button class="link-btn" id="expandAll">Развернуть всё</button>
+            <button class="link-btn" id="collapseAll">Свернуть всё</button>
+            <button class="link-btn" id="resetFilters" hidden>Сбросить фильтры</button>
+          </span>
+        </div>
+      </div>
+      <div id="tree" class="tree" role="tree" aria-label="Разделы TDOC"></div>
+      <div class="step-foot">
+        <button class="btn" data-goto="1">Назад</button>
+        <button class="btn btn-primary" data-goto="3">Далее: задать вопрос</button>
+      </div>
+    </section>
+
+    <section id="step3" class="step" hidden aria-labelledby="h3">
+      <div class="step-head">
+        <h2 id="h3" class="h-page">Задать вопрос</h2>
+        <p class="lead">Контекстный поиск по тексту документации TDOC: находит фрагменты, где описан ваш вопрос, и помогает добавить нужные разделы в документ. Это поиск по документации, а не сгенерированный ответ.</p>
+      </div>
+      <form id="qForm" class="qform" autocomplete="off">
+        <label for="qInput" class="sr-only">Вопрос</label>
+        <input type="search" id="qInput" placeholder="Например: как настроить МТЗ" enterkeyhint="search">
+        <button class="btn btn-primary" type="submit">Найти</button>
+      </form>
+      <div class="qopts">
+        <div class="seg" role="radiogroup" aria-label="Область поиска">
+          <label><input type="radio" name="scope" value="role" checked><span>Разделы моей роли</span></label>
+          <label><input type="radio" name="scope" value="all"><span>Вся документация</span></label>
+        </div>
+        <label class="check"><input type="checkbox" id="qInclude"><span>Включить вопрос и найденные фрагменты в PDF отдельным листом</span></label>
+      </div>
+      <div class="qsugg" id="qSugg"></div>
+      <div id="qGaps"></div>
+      <div id="qResults" class="qresults" aria-live="polite"></div>
+      <div class="step-foot">
+        <button class="btn" data-goto="2">Назад к разделам</button>
+      </div>
+    </section>
+  </main>
+
+  <aside class="summary" id="summary" aria-label="Ваш документ" hidden>
+    <div class="summary-inner">
+      <div class="summary-title">Ваш документ</div>
+      <div class="summary-role" id="sumRole">Роль не выбрана</div>
+      <dl class="summary-stats">
+        <div><dt>Разделов</dt><dd id="sumChunks">0</dd></div>
+        <div><dt>Страниц PDF</dt><dd id="sumPages">0</dd></div>
+        <div><dt>Размер</dt><dd id="sumSize">—</dd></div>
+      </dl>
+      <div class="summary-break" id="sumBreak"></div>
+      <button class="btn btn-primary btn-block" id="openBuild" disabled>Сформировать PDF</button>
+      <p class="summary-note" id="sumNote">Порядок разделов в документе — как в TDOC.</p>
+    </div>
+  </aside>
+</div>
+
+<div class="mbar" id="mbar" hidden>
+  <div class="mbar-stats"><strong id="mChunks">0</strong> разд. · <span id="mPages">0</span> стр. · <span id="mSize">—</span></div>
+  <button class="btn btn-primary" id="mBuild" disabled>Сформировать PDF</button>
+</div>
+
+<div class="dialog-backdrop" id="dlg" hidden>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dlgTitle">
+    <div class="dialog-head">
+      <h2 id="dlgTitle">Сформировать PDF</h2>
+      <button class="icon-btn" id="dlgClose" aria-label="Закрыть"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div id="dlgForm" class="dialog-body">
+      <label class="field-block"><span>Название документа</span><input type="text" id="pTitle"></label>
+      <div class="two">
+        <label class="field-block"><span>Организация <em class="opt">необязательно</em></span><input type="text" id="pOrg" placeholder="Например, филиал «Россети»"></label>
+        <label class="field-block"><span>Для кого <em class="opt">необязательно</em></span><input type="text" id="pFor" placeholder="ФИО или должность"></label>
+      </div>
+      <fieldset class="checks">
+        <legend>Состав</legend>
+        <label class="check"><input type="checkbox" id="pCover" checked><span>Титульный лист</span></label>
+        <label class="check"><input type="checkbox" id="pToc" checked><span>Оглавление со ссылками</span></label>
+        <label class="check"><input type="checkbox" id="pQ"><span id="pQLabel">Лист «Вопрос и найденные разделы»</span></label>
+        <label class="check"><input type="checkbox" id="pChanges" disabled><span id="pChLabel">Добавить лист изменений TDOC (после проверки обновлений)</span></label>
+      </fieldset>
+      <div class="dlg-sum" id="dlgSum"></div>
+    </div>
+    <div id="dlgProgress" class="dialog-body" hidden>
+      <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="progress-bar" id="pBar"></div></div>
+      <p class="progress-label" id="pLabel">Подготовка…</p>
+    </div>
+    <div id="dlgDone" class="dialog-body" hidden>
+      <div class="done-box">
+        <div class="done-title">Документ готов</div>
+        <div class="done-meta" id="doneMeta"></div>
+      </div>
+    </div>
+    <div id="dlgError" class="dialog-body" hidden>
+      <div class="error-box" id="errText"></div>
+    </div>
+    <div class="dialog-foot" id="dlgFoot">
+      <button class="btn" id="dlgCancel">Отмена</button>
+      <button class="btn btn-primary" id="dlgGo">Сформировать</button>
+      <a class="btn btn-primary" id="dlgDownload" hidden>Скачать PDF</a>
+    </div>
+  </div>
+</div>
+
+<script src="vendor/pdf-lib.min.js"></script>
+<script src="vendor/fontkit.umd.min.js"></script>
+<script src="js/search.js"></script>
+<script src="js/pdfbuild.js"></script>
+<script src="js/tdoc-chunker.js"></script>
+<script src="js/live-render.js"></script>
+<script src="js/updates.js"></script>
+<script src="js/app.js"></script>
+<script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://perplexity.localhost","http://localhost:1420","http://127.0.0.1:1420","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  const DEFAULT_LINE_HEIGHT = 16;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  const PICK_CAPABILITIES = ["pick"];
+  const PICK_CHAIN_LENGTH = 4;
+  const PICK_MAX_TEXT_CHARS = 120;
+  const PICK_MAX_HTML_CHARS = 300;
+
+  function truncate(value, maxChars) {
+    return value.length > maxChars ? value.slice(0, maxChars - 1) + "…" : value;
+  }
+
+  function isPickableElement(element) {
+    return (
+      element instanceof Element &&
+      element !== document.documentElement &&
+      element !== document.body
+    );
+  }
+
+  function resolvePickTarget(x, y) {
+    if (!Number.isFinite(x) || !Number.isFinite(y)) return null;
+    const element = document.elementFromPoint(x, y);
+    return isPickableElement(element) ? element.closest("svg") || element : null;
+  }
+
+  function pickLabel(element) {
+    if (element.id) return element.localName + "#" + element.id;
+    return [element.localName].concat(Array.from(element.classList).slice(0, 2)).join(".");
+  }
+
+  // Only attributes that help find the element in source. data-* values and URL
+  // query strings or fragments can carry tokens.
+  const PICK_ATTRIBUTES = new Set([
+    "id",
+    "class",
+    "name",
+    "type",
+    "role",
+    "alt",
+    "aria-label",
+    "href",
+    "src",
+  ]);
+
+  function pickAttributeValue(attribute) {
+    return attribute.name === "href" || attribute.name === "src"
+      ? attribute.value.split(/[?#]/)[0]
+      : attribute.value;
+  }
+
+  function describePickElement(element) {
+    const chain = [];
+    for (
+      let current = element;
+      isPickableElement(current) && chain.length < PICK_CHAIN_LENGTH;
+      current = current.parentElement
+    ) {
+      chain.unshift(current);
+    }
+    const attributes = Array.from(element.attributes)
+      .filter((attribute) => PICK_ATTRIBUTES.has(attribute.name))
+      .map((attribute) => ` ${attribute.name}="${pickAttributeValue(attribute).replace(/"/g, "&quot;")}"`)
+      .join("");
+    const text = (element.innerText || element.textContent || "").replace(/\s+/g, " ").trim();
+    return {
+      chain: chain.map(pickLabel),
+      html: truncate(`<${element.localName}${attributes}>`, PICK_MAX_HTML_CHARS),
+      text: text ? truncate(text, PICK_MAX_TEXT_CHARS) : undefined,
+    };
+  }
+
+  // Hover asks once per frame, and innerText on a large section forces layout,
+  // so only the rect is re-read while the pointer stays on the same element.
+  // Clicks ask for fresh details since the page may have changed the element.
+  let lastPick = null;
+
+  function describePickTarget(element, fresh) {
+    if (fresh || lastPick?.element !== element) {
+      lastPick = { element, details: describePickElement(element) };
+    }
+    const rect = element.getBoundingClientRect();
+    return {
+      rect: { x: rect.left, y: rect.top, width: rect.width, height: rect.height },
+      ...lastPick.details,
+    };
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+      capabilities: PICK_CAPABILITIES,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_PICK") {
+      const element = resolvePickTarget(event.data.x, event.data.y);
+      postToTrustedTop({
+        type: "INLINE_EDIT_PICK_RESULT",
+        seq: event.data.seq,
+        target: element ? describePickTarget(element, event.data.fresh === true) : null,
+      });
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_BY") {
+      const { deltaX, deltaY, deltaMode } = event.data;
+      if (!scrollForwarding || !Number.isFinite(deltaX) || !Number.isFinite(deltaY)) return;
+      if (deltaMode !== 0 && deltaMode !== 1 && deltaMode !== 2) return;
+      const lineHeight =
+        parseFloat(getComputedStyle(document.documentElement).lineHeight) || DEFAULT_LINE_HEIGHT;
+      const scaleX = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerWidth : 1;
+      const scaleY = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerHeight : 1;
+      // The selection overlay receives the wheel event instead of this iframe.
+      // Instant scrolling preserves trackpad deltas even on smooth-scroll sites.
+      window.scrollBy({ left: deltaX * scaleX, top: deltaY * scaleY, behavior: "instant" });
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
+</html>
