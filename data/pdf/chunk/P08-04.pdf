@@ -1,0 +1,965 @@
+%PDF-1.4
+%ÂµÂ¶
+% Written by MuPDF 1.28.2
+
+1 0 obj
+<</Title(print.html)/Creator(Mozilla/5.0 \(X11; Linux x86_64\) AppleWebKit/537.36 \(KHTML, like Gecko\) HeadlessChrome/159.0.0.0 Safari/537.36)/Producer(Skia/PDF m159)/CreationDate(D:20261216201358+00'00')/ModDate(D:20261216201358+00'00')>>
+endobj
+
+2 0 obj
+<</Type/Page/Resources<</ProcSet[/PDF/Text/ImageB/ImageC/ImageI]/ExtGState<</G3 3 0 R>>/Font<</F4 4 0 R/F5 5 0 R>>>>/MediaBox[0 0 594.95999 841.92]/Annots[6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 57 0 R]/Contents 58 0 R/Tabs/S/Parent 146 0 R>>
+endobj
+
+3 0 obj
+<</ca 1/BM/Normal>>
+endobj
+
+4 0 obj
+<</Type/Font/Subtype/Type0/BaseFont/AAAAAA+Carlito-Regular/Encoding/Identity-H/DescendantFonts[150 0 R]/ToUnicode 151 0 R>>
+endobj
+
+5 0 obj
+<</Type/Font/Subtype/Type0/BaseFont/BAAAAA+Carlito-Bold/Encoding/Identity-H/DescendantFonts[154 0 R]/ToUnicode 155 0 R>>
+endobj
+
+6 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[134.25 673.92 210.75 687.42]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi)>>>>
+endobj
+
+7 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[233.25 673.92 315.75 687.42]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of)>>>>
+endobj
+
+8 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[245.25 645.42 273 658.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%80%D0%B5%D0%BB%D0%B5%D0%B9%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D1%8B-%D0%B8-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B8/%D1%80%D0%B7%D0%B0-%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D0%B9-%D0%B8-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D0%B0%D0%B2%D0%B0%D1%80%D0%B8%D0%B9%D0%BD%D0%B0%D1%8F-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0/%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B2%D0%B2%D0%BE%D0%B4-%D1%80%D0%B5%D0%B7%D0%B5%D1%80%D0%B2%D0%B0-\(%D0%B0%D0%B2%D1%80\)#%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B2%D0%B2%D0%BE%D0%B4-%D1%80%D0%B5%D0%B7%D0%B5%D1%80%D0%B2%D0%B0-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%B0-%D0%B0%D0%B2%D1%80_%D1%80)>>>>
+endobj
+
+9 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[164.25 627.42 240.75 640.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi)>>>>
+endobj
+
+10 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[250.5 627.42 309 640.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-normal)>>>>
+endobj
+
+11 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[510 613.17 526.5 626.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%80%D0%B5%D0%BB%D0%B5%D0%B9%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D1%8B-%D0%B8-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B8/%D1%80%D0%B7%D0%B0-%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D0%B9-%D0%B8-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D0%B0%D0%B2%D0%B0%D1%80%D0%B8%D0%B9%D0%BD%D0%B0%D1%8F-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0/%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B2%D0%B2%D0%BE%D0%B4-%D1%80%D0%B5%D0%B7%D0%B5%D1%80%D0%B2%D0%B0-\(%D0%B0%D0%B2%D1%80\)#%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B2%D0%B2%D0%BE%D0%B4-%D1%80%D0%B5%D0%B7%D0%B5%D1%80%D0%B2%D0%B0-%D0%B0%D0%B2%D1%80)>>>>
+endobj
+
+12 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[162.75 594.42 243.75 607.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri)>>>>
+endobj
+
+13 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[253.5 594.42 312 607.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri-normal)>>>>
+endobj
+
+14 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[510 580.17 526.5 593.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%80%D0%B5%D0%BB%D0%B5%D0%B9%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D1%8B-%D0%B8-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B8/%D1%80%D0%B7%D0%B0-%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D0%B9-%D0%B8-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D0%B0%D0%B2%D0%B0%D1%80%D0%B8%D0%B9%D0%BD%D0%B0%D1%8F-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0/%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B2%D0%B2%D0%BE%D0%B4-%D1%80%D0%B5%D0%B7%D0%B5%D1%80%D0%B2%D0%B0-\(%D0%B0%D0%B2%D1%80\)#%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B2%D0%B2%D0%BE%D0%B4-%D1%80%D0%B5%D0%B7%D0%B5%D1%80%D0%B2%D0%B0-%D0%B0%D0%B2%D1%80)>>>>
+endobj
+
+15 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 529.17 156.75 542.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of)>>>>
+endobj
+
+16 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[166.5 529.17 225 542.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-normal)>>>>
+endobj
+
+17 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[230.25 529.17 314.25 542.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-both)>>>>
+endobj
+
+18 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[336.75 529.17 374.25 542.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-bothlim)>>>>
+endobj
+
+19 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 513.42 120.75 526.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi)>>>>
+endobj
+
+20 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[143.25 513.42 224.25 526.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri)>>>>
+endobj
+
+21 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[234 513.42 318 526.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-both)>>>>
+endobj
+
+22 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 476.66999 150.75 490.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi)>>>>
+endobj
+
+23 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[156 476.66999 237 490.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri)>>>>
+endobj
+
+24 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[259.5 476.66999 342.75 490.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of)>>>>
+endobj
+
+25 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[351.75 476.66999 435.75 490.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-both)>>>>
+endobj
+
+26 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 445.91999 150.75 459.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi)>>>>
+endobj
+
+27 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[156 445.91999 237 459.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri)>>>>
+endobj
+
+28 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[259.5 445.91999 342.75 459.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of)>>>>
+endobj
+
+29 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[468 445.91999 525 459.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-tobb)>>>>
+endobj
+
+30 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 431.66999 112.5 445.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-tobb)>>>>
+endobj
+
+31 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 415.16999 150.75 428.66999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi)>>>>
+endobj
+
+32 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[159.75 415.16999 219 428.66999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-normal)>>>>
+endobj
+
+33 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[282 400.91999 310.5 414.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%80%D0%B5%D0%BB%D0%B5%D0%B9%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D1%8B-%D0%B8-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B8/%D1%80%D0%B7%D0%B0-%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D0%B9-%D0%B8-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D0%B0%D0%B2%D0%B0%D1%80%D0%B8%D0%B9%D0%BD%D0%B0%D1%8F-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0/%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B2%D0%B2%D0%BE%D0%B4-%D1%80%D0%B5%D0%B7%D0%B5%D1%80%D0%B2%D0%B0-\(%D0%B0%D0%B2%D1%80\)#%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B2%D0%B2%D0%BE%D0%B4-%D1%80%D0%B5%D0%B7%D0%B5%D1%80%D0%B2%D0%B0-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%B0-%D0%B0%D0%B2%D1%80_%D1%80)>>>>
+endobj
+
+34 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 349.91999 150.75 363.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi)>>>>
+endobj
+
+35 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 335.66999 155.25 349.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri)>>>>
+endobj
+
+36 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[177.75 335.66999 261 349.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of)>>>>
+endobj
+
+37 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[270 335.66999 354 349.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-both)>>>>
+endobj
+
+38 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 319.16999 150.75 332.66999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi)>>>>
+endobj
+
+39 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[159.75 319.16999 219 332.66999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-normal)>>>>
+endobj
+
+40 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[224.25 319.16999 308.25 332.66999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-both)>>>>
+endobj
+
+41 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[330 319.16999 427.5 332.66999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-tobb)>>>>
+endobj
+
+42 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 289.16999 156.75 302.66999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of)>>>>
+endobj
+
+43 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[166.5 289.16999 264 302.66999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-tobb)>>>>
+endobj
+
+44 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 258.41999 156.75 271.91999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of)>>>>
+endobj
+
+45 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[166.5 258.41999 225 271.91999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-normal)>>>>
+endobj
+
+46 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 241.91999 150.75 255.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi)>>>>
+endobj
+
+47 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[159.75 241.91999 212.25 255.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-single)>>>>
+endobj
+
+48 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 225.41999 156.75 238.91999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of)>>>>
+endobj
+
+49 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[166.5 225.41999 239.25 238.91999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-bothlim)>>>>
+endobj
+
+50 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 189.41999 156.75 202.91999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of)>>>>
+endobj
+
+51 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[166.5 189.41999 225 202.91999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-normal)>>>>
+endobj
+
+52 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 158.66999 150.75 172.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi)>>>>
+endobj
+
+53 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[173.25 158.66999 254.25 172.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri)>>>>
+endobj
+
+54 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[264 158.66999 322.5 172.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-normal)>>>>
+endobj
+
+55 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[345 158.66999 442.5 172.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-tobb)>>>>
+endobj
+
+56 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[74.25 127.91998 156.75 141.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of)>>>>
+endobj
+
+57 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[166.5 127.91998 264 141.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-tobb)>>>>
+endobj
+
+58 0 obj
+<</Filter/FlateDecode/Length 10759>>
+stream
+xœí}ÝŽ#;Žæ}>…¯X(Q"85×³8À>ÀÙ™n4ª˜Þ÷GHTH²#œN§4N]!‰ú¡¤ï#)ã|šþw²'{úŸFý•L‚”øô×·ÿ~sžL8¹Œ§pr6F“’s'oÇàNÿü·ÿó?NÿõößoÞ€S‰ç?ÕßþõãÍØÀ|2HŒ'ãmâÓÿþ·S+üçßÞþåßüéoÿïÍž\8Å'jþóÍ$—ðdRD:™„iú~-ûçßÞì‰Òôó‡›kž>õåC?•Žèd<³›>l„ÿüÛÛ¯¾ýË7<—_§Îüó?ßàÜÁòð§?¼ý«%gÿ×éÏ¼±a‡‘¢ôØŸÿ÷ô¯àÛôC4É“OÞ•húŒ³èœËôÛ¯ÓÁD8E¿ü:å‡XŠúm.
+\—6ÔñûsQÑCð–—¬uÓÞX_ åÜ¬ óœ‚ËEñq.ÊzÇ6â†Vñü°Cš&è\‡_šä|Â«zpÄùë8X½ò˜æØZò¡Œ ûeþÁEýÕ:†­-ÌÓ'‹>$Ä«•~Ký.OózÔ ŽGv4C5¢‰‚5€‹~Þ²÷¥µ_s’`äþ$qÖõ'IHÐ¯#$Ú9I¬²Õ$¡RÇ{'I„ÐŸ%N Û¥¹Öë°%Ä ±ßWÁÒ½škí ¹ìû&Ñ&Ž†V-´EJsDÀEAždCò·wÉ~Ó~GÃçDK1Æ«u×¦„(]ì¥«¤!ú#Ës«Rò¾™ˆ:Îã”¤(tDëØ$¼uemjsEÒÕ.©ç‚Ò£6W®`¥¢˜+eJÆ?¸´œJ(’-Ã1O·`ˆÆòÃ…^ôaµI YÕ¨¼I8bV•ÏL´Þe\¯Œ?þ|3 OäÜf@³r¤k„Ë‘.œ Mr¢ãêHá$‡<9ÓÙo¿Í:;T¶Ål8"—Ö#Ê»ˆnÝy`†€!5ç02žØAù\X†4DOÖŒóÁŠJÍ$HÉÇHÍjmš5®Üçn]Î¿ƒÎ²ÖØèT—åùãÁ£µy,çãdÈ¢EÛœÉDÇ1õ6’§¬¨Òl› §õŒcÙÉCc]ÉXäÕÑ[)×ËÜ~á’óè;Û9ûèuNÉ9°>]-jØWCÍ‹eÀ9úfål×£ì«æ[¥z×Ëy°Ó*rÌ¥òß›‰¸s‰¬-­*v7zŸBLWgÉp<†­+˜[Àúh;'µ­Ý^Nƒ,\^ó©6$›Èu6ÈÍÍÍã”ÈûæÑiÕbF2ËQWúæã£Ä¨„þ8QÏÉp £VqJœëç“è¡±¦ÓµÌýqÕUÃÊ‹Í´ÎzÔï*‡°a ul[žÕé£ZÀþªæÃ²vù‚)”¢ìÜíàŒì›Î•ÎÂß³eH˜Rô´XtìØ—ö&,?xDê6Ë+¼b¸þó¡/	Xã¯ÎP€Ø/éÂÈ'âÞ¬Låp8†z#_í(û-x åŒH~1{¡>ÒÚo¿/7vIOý/ÕÎ=<ærEç=;Æo³!qX‡	-vŒS‚”5Æm†)”6ü2ïS­•Ãóp—»TÝ0ÞqûšVy°U3ms
+øãÏ·û÷ÍØìé¿Þœ·hP~ZþñÕÇßç¿{G`Z7I–¯úÒòíßß8ÈqŸ˜O‘ÙDæÓ7vÁ¶ˆJú]K“\‚,$‘–úRUÂß·#ÎQ«†ødÈ…0õaAœÁ:A'œÌ8>uô¼§Ë7Ãá&YÚáLz%+M»vÀ.Ÿ—ÊÇ­Ýg¤²òëÉzKIË½1èSã…4ª»//U{g9êª¯\öß‡ãä,®Çé‚‚ƒ›ÂØ¾xfã–ÑØDT[°Ášmm=”TÙ	]Ä@ÜÚhh ÷PkŽBJ®VM‰µªø1¶Ñy4äQì¢ü¬ñî<“_ÃDêö7&2:6ŽÜúâ™& ŽžöX—õõ«:ÃzR?Ð‚1“ï 1w¸¥ïµ!ûå‡;ÚOá$]7ŸÃmîBŸŒ ¦[GuÔ7âP¾¸€\»WßˆƒW·n}#†ì¾7â§Ñ[½G‚ý°Ð¸r÷û²¤ ©‹ÐBvÄ“P·ëF0¸¤aÝÝkmFu£a’õŽ#Ú~ÓpUÁ«·6{‚ÏËsƒ‡×²áñ3'é°{÷O¬ý÷Õó^§Ž- IÕ‡ƒN›¥aMßx=§¹rN³°ÏeöHd·˜öóh#'7@ö4">ìWž{*±®n`B¦X«­ùÉ10{¥¨hY¯|9*Å#Ç>T£p¯zžC¬%HWk)*Z¬:B…{?¤‘„H£Þ´ Kå†céÃè"uh§U›Æý¡e² ïr¦”ûâu$þ½ûòn Z)XoAz5`b€|ÕDÈk†åîÔŸè"l—©Ã–¢Ú{kv0ØÁþ^±{‰”‘QÎ—qDÞtû\¯™[Ø=Ý¢²y3ŠìML‰Ý†ui¿ù¹(ô#+ì“r'p‚¹zä pøº°ºyZYˆÑBã­±ÝØïB{7ÞÝ§ûý§-6oMkÔ}q¡ÓGéèör¯ßOÞqXG—ø£Ç÷û1(Hq;”ä‚5á$·~/ì LÜÎâ£½ë¹òÌÌ¦ ââml½-¾E—E&‘ƒ¤8¹Â¤ 0xÈƒ._Ü%f™h‚èeMövÅ/é[Þ&‡är­Ï^6«SýãÏç`ç“uˆbè¨VîOXÁ”8!¨ía¾¯5#Ø¶=NgàhéƒJ|F6 	d#Á‰åOÞ»Ó·$ ¿“óB~×Â†Â$-ß÷¥¥€äÑJ‘§Þ´/E$––ç•r0‰ÏÈ$"NÅÊÞß…?£% á´9yôÚ€ådˆ%½”µT-{]Ä@üsà‚¸Î¶€x&0^Ã,MÏ“ìgtïIZù`j‹zPPµå`w!’Ž£ QÐ1}J¨ó!ø~E‹h—^ìñûHŠ©tûx.íÂ•’&NÀ%è8VlÀýS}/øñ^N p‘x=$ã‚‚ƒ¥¹• ¼>Iîi+÷–»v¶iˆ=Ù+^À– „ýQC?/ ÂØÆŽí·Ñç®ßº?ŠØK0à¿nˆWØ³Ÿ<ÝH8ÚÀnì¦[«í´îÝïätïÚj9mš¢> Zäê$tð†[B†*žôB@Ö^Â|Ø%71ÑúÎpNÎ™€ñîì€®„ßËÜñ‚{¦«>ÖmÇûú«x¿/{—E,ûWÅûcšÝìsçpÿ3‚|â».Ñ†lIr"9Aù"Cjñ÷JìÈïD¬
+ˆU!sÿ'’!².ÖºQDCN–AÕ,-VJèBâÏÐ-%–œjÝRD“0ÔÍÒb¥„.d nuûºÆž:‡2µØõ/Ù š?»'uì8¨œ•“ŒO6zµ•1*d+_[ ‹“¯üÊŠUret1ñcì…‹ÎœWÄ`¼££ïNçæ@$k\}Â<HƒÔyRg¼ý»}°ûïßšŸˆ‚;fåIÿâ4Pt´oq4ÐA4ÐA4Ðµ¾:h ƒº:‚F	òá4Ðr|z6(ëvÐ@·‡}¬/ùí7žp@hiÃ¹ë%h r¤,ó…( Ã1ðÈð™žñ68LPŸ·œr* `Ómp¢ Œ.”Û mˆÖß’'ÀÀ¦{æ	ÞŸ%¡íl»*ÕGê²sÇÜ¶ë©†›ôý4p$7g;0lUúnZnƒ‡ëotåíÚ:²“#s8ë~GÂ÷íéÛ?žÄ¼cÔòý¼HT®ÿíÏi°ƒÁ„‰ì3ó+c"a/¾F"ó1DÄ“wÑ€œIEÈ6ÅDnbˆ‘NÉ÷‘%‰qšÄ]"ù·Á:àÀÂBJ$—÷"«ã$›þxþ^~Æ0–Ógt;” MB©à4=¾å
+IS¦Ï­4ƒI,Ív§tÖ#Í²”ÒÄ“òé¯·d 2RR?²aL‚*ƒM@ï’…ª:y‰¬;µ‹LŠ1Êº´Ÿyç¼«U%ƒIÞØñªSÈx ˆäUï‘$ó+TMÆFÞ‘“8]PƒGóÐþõVÿ*J§“.'­¹ª'µÏõ•–¡q>N-+øIo¬tõÓŸqúºôŠŸ¾:Í}Ý$’Âqée€IÉº0õò4ç¥½2¤yÐü<–~Ë2ÒþTM†åK=oJÕ[ZSÍÅ¹ÕzÖõª	¾ôDµ–.«–MéÝj‰-Q¯Åó€å¥ú×Ûßw²Øñ!@Æ/ê»'ÊýÇ›—T	–~¯¤É `”‚«"âRÆÃ|©ÈxIûZ)†åxÄP·ª+T}i£Ø‡8F8ÉvçÂIòÒ¾`ŠØÒ|{dˆ}Í±àI<¡hy¿–7oÒd³•Á ´òO(Õ«½ÓP2?Äd 3Ù1/æJ¥ÚnOª[½ŸÞø(}x-sê3.ÊÄlÐ³õ¢L!kíz®ÄeõU…ÄŸp@ëŠ´R¬ž„“Ó§nX-/zÔåŒäŸ¡ ø|'	×
+¦`X6÷•~J¬Ô¨JÉsóÖpHžçƒ˜¤i´g·«ºùÙ°_1ËoD…ˆ7ûw?=x…ˆ†„úþfï}`ð	ŒºGgØ±\à¯Â~–wNÈ {¤•‘AëM`™ µ•©äÊœTåŒä13ž–W‡ÄÌœS/¾†…Ñ-_®zc{±¼C›(›:Äõj~îÎröÈ¥‰ÎÏžë[–æá¹þ³y®ƒçÛ€~Œk £À¦ÈÐ4Ê±B,‘º@?RèGn~ä.Ð<}†Ð,iÄ¹‹ô#·H¿È
+Ò©BúóéÏe(¤_U§þÜ0jgü­”U@yî¨çþSÐ»êjÒçQQ`~>š·‚ú1NZGõË}SU}aÒk¨Cõ#NzC¥+N†êGÙ_‰Hcýˆ-Ö8ñ\aýˆÖ8&ÖXÿª¦¶X¿ª¢šdØÁús³õÌ-
+V“|é‹j9„Ø¯ú·ZfËPÔëñ<dy¹žÁþ	œ3BÜ)º;'o.…Ã+g½ãfÍ¸î’Ÿý[pâ‹ >$ãˆ<ž~¼…„Æ¹`+ñ÷J,æ@S"UÈ@¬
+y1=ðç#¸Z·ÈÞ8ïÐÕÍÒb­„*d þÝÈ¥×Nù*Ý˜½Á0¡ºYZ¬”Ð…Ä­n‚ZËzµib‚{ÅœZ8²\„kž3kÀäN°ikxIš¬•¬!N² h‹‘HŽIÈ+C¦ÅÊ4T¥ŒäŸa%.ÐŽèkõÀŠG‰M«=H‹+5T)#ù§¨.yõ«VÀoÉ®~%×ŠèrFòÇØ|ç£”4“É=P½4Pý%Au6`'ZdÃmà@î~>äns°˜D!œßˆ—
+–:g>Oì@£ÞËë¨¬yy)››)ì"v²K4!aK§äc¤?ÌÎâ‚ÌxŸ’ë…ØÔ¾á8Øh8ªdÜ)ãà¶y
+à´kY˜?=©Ì<1±óID:A, /ËsÇ¹kswÕÈ7Qæ¹tÄ×9ZŽˆ¼‘O‘WEI½óéÞwFäéŒÂõ÷Çýü±,¾&ƒÁ0ÀoøÛ0-Æ°«ª¸Çm–Þ[ã~ªáÄ¬ÊnüIMàOêþ¤^àOêþ¤sè
+V|`šb\\Ò¬J:GÃø˜¨Ã&jùÀtÅñ+>0u"Rù“êÈŸÔFþ¤NäªNñ¹aŠùÊ(ŽL)«Ø´Ü-ŠuËý§ø¹ÔýIÐŸ¤BRú“BË&lùÀ„=>0ãXPóÉ·|`ò=>0µ¡?©ú“z¡?©ýIsèOZ…þ¤:ô'uBR?ô'õBRú£Ô«¦¸ï°¹Ëª…ƒ]60D½˜ž8ô'Z6Ñ‘;A 04å®üñ(àÄ•ø{-NÁ™Ú)eô¥¥ˆGÈÈöüBÏBªv7‘1¯DÍ~qN ®Çé%½éc´&C^òQ|WsÕëµ«Å­ˆ›Eÿ€ðL&9lWº‘—}8X®›U‰‹U!ñ'è–È µjÉG¹ª¤X·ªt}éC,5x0ñìC{¶Õ/ÇðjìÁð¾ž5wº7E2æüÙ½ ’øÀÙ°Ú "JÞAm jy1'u9#ù'XPpŒ£ÉO§RÐy6!8ò++¹R¤*g$Ì™7#Å“!}½¨pÕþ#,üEÃÂ=[Sm…_ÌYS”‹?¯ÍFoÀF¿Zîµ\™‡ªœ‘ü3ìbpl0Z»:6C ”LW¼:\Ör¥HUÎHþ
+F #\;¬”l¥É
+Ü]+XÉ•"U9#ùCÿp~6ü/æ0£›D¡Ž®Ïì0SP+HË n1?Ÿ[Ìmmè×m"iÚÐwÚD(¬Š¯	,' šÀB?En¹¨ˆ ‘u,7–×–È:m"^X“,Xè«€¶òc&°J…ÀÒÕ«4¬P5EƒBêheýSº¥ÐD¥ÿ
+¡¤»ºPOeT
+EU†æÁÕ–HÖú6 Md-%Òu@ú6 Md-%Òu@›ÈÖ–Èš€6®,Éù}Í: Mþ^M‡6 MWQM²N@[i¶ž¹Ý€¶ÒÕrè´éþ­–YÐV†,/×§§°¢—Q’w$*
+«ˆ+
++Jfäà+²j UE<„ÂšæÍRXøÒÑ…_ôTÖ2N¯Naé%¯¸*½^µX/nUÈ@Ü.ú‡RXZ7ÅUéfi±RB2†n…hÒª)®J·J‹•ªŒ¾ô1–Z3@ø’AŠZ#Hñ­¹¢°ð`o(,mb4U¥D%Wæ¤*g$ÿª)¦JAEUU
+j¹VD—3’?èÌ[( 1¤¯Laµ‡ßƒÂz1
+ëª%½Jaá‚.úÔ›¤³Lrô[Ã%4ÁÇÕ1\‹ÕF¡ˆ³}ÉÃ•·
+†Îg¢Ù=tó—+9.37X²¾ÄzÚoyb¤³ßX_Ú½%—öÞ /Ëiv,ŒS:Ì»¿\©*XÉ/ünÙÌö¿ì‡áÞ›y¦+jÖð“_A<?oûý³WGæ­½ôØ\õÅ{É]žßÍÓ­yZ¢OKÜái‰»<-qhˆ”š@C‘õxZJž–RËÓRêŠXN¶Ió´"+<-ÛŠ§Í?ž6—¡xZUâisÃ#™5PÜ¥RV±œ¹[šûOñ¦sW×†eT›‡æÁ­xZ¢–§¥Øò´{<-Å&Ð)´<ítJkxZ
+-OK¡åi…ÁkxZ
+OKá<šrjÓ<­ôt-O;W±Š4\ZO››­gnèò´¹/ªåÛPCÝ¿Õ2‹-O›‡,/×§çi)FÓÒ´YZ±´D()Utl_X¾EËþ5)ZvEû´ ¾¢h—qúZÞÔäÄ¥¡²hü”IV-b%,Ë]}Þ>Ä€¸EßA+ðj/kéÖ»ãm­[é7_ª	¹¹ºRøç…€lå±•¤®Ù5¶‚88ÖlÉ?´q÷‡P?t?JÕTC+z5Ty¥.¤%Ú‚¬T0B­ uˆBV‚U]8|ç^C+nÀ–u[{	YÑ9­6+*=ÖÇ +ÏßÁ.ã7?—‰>¹ ±¾»áT·lßnž_ât”ºj°÷ó·#§¡Q»÷£{æüTß§Ñ~{=…ãÆ›Ø‡õupÈ¹ãÎ}áX¤·HR'“jøâ®”ÙP÷­íw	o÷-±£r&wpwRKW2›*ž·6wÈþLx€¿çžJ( âê‹{zhLá)2Ó³&;ròÎß]ØZÄÐ1orÌIÎµËÜŒ1mÉ°ûë²#a¶ä÷åÞ-Ó7!D¶Ó%Þ’H÷ÈÖûÉÖ0—Yvdë=²õÙzGJÙzß›­wìYs¿4¾Õ)èYÒøB°Ë
+@´I5¼ë©¥á“Ü6Ç(½o¡.ïö¯Ë_¿‡Œ‡0°Eì˜ª@1¦Ð\ x®¢*›=šo¸OÝ-ßÁØÞ(óV04Ww<._0‰{AÒóF‡ˆ+w‘4î!†6o´;y£EÜ¸s„›wdEÖyGVÄ;‡¥ÅÉ‹hjJíÍ!âuÔý$K)ã´ÃÔâìP~ÌÞ¥ŒâÍ¡«+Þ¹]Åm¡´¿88hU‹+Dé”â2Qz¯8WèŽ.neLŠ»F<š‡V;sˆD”>éB¼(©ªÎOZSåË!Òµ/Gˆ®ñå™ü+_‘®’F‹híÊ!²&i´W®!ºy(]åÊ!¯æ‚k\9tÕsmÈ}nµž´E½j~»Ö“£tYµjJïV+lˆz)Nã•ê³;rÈÃ ûÚ‘£H¿WRy57U™¡û²òõ#Ü8Ù—tã›ÇáÆÑ‘?™G§±‚úLñ€Ë÷p †×®ërU"7»«7ã‡LŸ/žìnÈ³sÆýÂ?Á_Ý7Zcäîª‚n¸ ná˜Ç/Öh"ttû×­&¹]sä¶ûl,XÓ¸oG Ãnv}ãuvÈl¿[æN­F²WêK+Ä\ÅOucv
+j÷9
+÷éN¨’IDj“<¿èÓéÇ›·Ñ0AÐÒïZ
+6ŒNÞºU%ô¥ª„‡Eÿ£e“ØÅZ+y:ˆ8A­U‘ªö—ºÂÏÐ)ºd‚'ç+¥BŠÆ¦D©j”’ªö«úÒV­½QpzÁ|0ªù|dƒyÁ‡ãCš¨þeöt0¤¯¹²-ìÀ8 ‹•ePReET	}ég˜Ì$@–µjµäñ;Š±Þ›”T) JèKc2%ûÎd#'“ùr™_TóùHüòš‰_d±I4¿Áj¾d¼@¨CÙ÷´µ pÎo!T‹]‹•eÐ…ÄŸaX¨M¹èF(½œh¥[WJ”BâOÑÍQ4èãZ7½ñZ©V¤ZUÄ@ü £1£Áéy‚³¡±Ç
+tóùx¬`/@ù±ZÓC¼[ÆG¨ÖÏªuë+Ñ®ŸáIãNíùÁg¯‰a
+Ë_{Sˆ”¢cÖÞÑRóˆÈäµ3…Hƒu–µ3…#»¨½)DÆ6ª½)D,ó(*oŠI–½)¢­á.?foŠRFñ¦ÐÕoŠÒ°â9P4(>J×âŒP:¥8-”Þ+îªŸ‹D‘â.Q†ŽæÕÎ"YgÆˆ¶}‚[d¢5TÞ"]{SLo­¼)DFÞWÞ"•¨Ü)D¶v§YãN!Â•;E´~Ëúnù{5Ú7¸uÕë¼Á]š­§mQ°šáG¸K§UË¦ôoµÄÚG¸Ëå¥úôÃ”‡²ò§X„•;œø|¨|'úÂüù#ÐÏ¯ùøv„ãñí'F7³?E§¯uMÏ),”	È	0ÔV²²ÖÕÇ]á#€Ê*!&àusbä	väÄxGNŒÒ‹¯øÀHOPp)êå˜ùª-UËÚÓß÷¥ë%ù $u}tÞW:1˜˜$OÖI	UëÕ÷}éãuËÎ0ƒZ)°1"¢ÊöUÒ¢@UÄ@ü˜”›³³N'¨—ÃÈTó=_#óâr~ýxõ“pÇÓ#Ç1T{ &0Õ›@%U6D1?Â´øˆóc»“iqÉ¤*ÕÀ³ÛÝ~û“åHßq¯ûbÙÊ1¡©ÎãdÿÓBöÛ³+Ewõ5ê#ËÚ‘ÁþÈ`ÿ	ìGöiœhM¹ºßÌÑaÃÑa£ÃØ†<‹°ò,â&äY^]‡<‹¬ò,â&äY„’(5Û‚}–;,V,Ö,¶,vX:ì²t¹aŠ‘Ê(îJ)«X®Ü-ŠËý§x3ÕÕŠaË£¢˜8T<6<†uÐsDl‚žEÖ=‹´¡ép¢¦&’¯¨Ú¥é°CÓa‡¦ÃM‡-M‡3M‡+škš;4öi:ìÑtØ¡é°OÓå¾¨VC¦Sý[­2lÂžóˆåÅú¤,:ñ°öOÎ%éóˆ~Ád’DØáw%”lD(Vêû¾Tð¸"ãSr•NQv=†ªMJªÛŸè
+[>–}ð‚ŽÄªù	y8ß~Êx¤#1xgÒÌ …/IQ²‡)S-T¶‚÷!Ô¶BI•YP%ô¥± 'X¬ÅËÁaªùö³ an~Ù’7X—ûêxØñÚÀSâ`Çk[Q°g{m`À¼äóùÜæV4ŒããØAÃ˜:ë<e¸BÃ˜:.ëÌ­Ë:sÏe¹†1·`scnÁ0‘0ŒS†å–ËP`˜ªNa¹a
+÷É(„¨èª ¤Ü)
+rÊ½§À)ÕÑ
+ÆÊc¢Ð®<x4m……ql}Ö9´`‹×–‡PƒaZ0Œ±õYgìa3µÃ¥tËcì€aŒÆË`b†1V`XþROì‚a¹5ÕlÄS
+VS;>ë¹Óª…Sú·Zd¡ÃòåÅúüh:+®Ð°,ü^	Ù8ˆPã^#i.àÐ0¥“Â½T›*ii¿* +\ëô±hXr/†%8Ð°×GÃ–QüZhoÄzk[Ahå_PªÖz%Íf¡*¡/}„µ(pRr/ç¶_Ú‡Óþ­Ð’ó†7-ÔX:€¥X:€¥Ï–ÞûÎ#ð *‹©6%%0áú¿¿èò¥ŸnÑ`WàØ{¡9±í¿íS=`r÷|dy…‰¤A‡È¦ÖWJ„m>‘6®R¶‡DÖ‚C"mòˆp‰LZâkpHÄë×!&Y‡@ƒCåÇ•2
+8¤«+àPiXÁAŠ1Qºh¥tJ`Jï°FõsAuÊˆô§Í«±!‘¬±!’,«|"kóˆt‘6$²éÙ$¡6$Â6D6žÇÒÆ
+’¿ëÉ¿TóFU¡§XnžŒ¹ÙjÚ*õÏ}Q­j±!Ý¿Õ£&ŸA²¼TŸ*¹ÙxâT'4ÈÒ*£JvW¦ú5ˆ¾°|ÿer˜{Á”þHiÐ“?YJƒ<N_!dÄSeÔ¶R–±––¯KèKbTr 11-‰v_Ä TíoLÂft7àx!H$,×P’rßav>‘„ðuoˆÈˆ¼ÿvåíúvåmçvå¡åÞEØ‰DqÃ½“wíõÊ»^$Šˆò]„«Ç÷DÔy|OÄÍõJdåzå}u½Ê?–ëU.C]¯Tuêzµ´KÝ$rûÕC©ªn'¹SÔ-&÷žºï¨ŽV7£<&ê•æ¡­îWÞ®ãPÈ¥†zYçzå’Ü¦†e$ÑÈ*Edë•ãözå¸‰CYC½‹p}½r|KÇõõê<EòdÈ_ªy£ªÐ3,·FÏÅÜl5m•‚z†ç¾Ðk!wš^7ªõËCQ/Æ%eÏ§¼])Ž<y•¾âÝg‘fÝå±ÁØ×üú@º|þ	œ{ÖFqë¹=Z¦Z^>î
+WÚ|ì5ÑÇWfÛÉ‡ƒmy¶=â»î’ÛAf`eö'ZMþ­3u#Ë›•»ððûhÂ]}šfk¬õþËÀx.ìÀ~÷t.¨R°Óé1…ëÓð¸9ýŒ7§_–)7M¤0šHöDay6õ[X:%zï“k{KÝä:‘J“@ˆm?’%„AÊ” †¸žd&´Øq6ØÅBÂþ™#²Ç¯×ý:Æ
+æÑMÉÇHñús`•œÌ½OÉæ>YöÈF‘`ëºO†•\èÆÁˆä9$÷ƒ NB–ù !zr“	Œ‰ÕC…e‘ƒŽ ¤Äc@Ó¬z_Ääý7_&ò/smm‡âyÔÀËµ'¿¾Ó½Ê,Ã9zlUÚjC>Õñã†4}ƒý}?Í0Þ†Vu¸ÏŒç Ò±¥=Ù-ËñüäÈÉõýªü„W2n?sÜQ‰ìG‘l¢žÕÜº‰Þp¤nùýÐµõ6bWïÈqK´ÔèÞa´”/€÷.ô‘ßêùvPê ”ºè#¥úÈçî:w°í€Üqî`Û‹üñ:òg’ô‘kçn;æ24ø8×5øÈßŽ¬€‚ä¸çÛÁßŽÜy
+Tý¬pÃ<$
+^$åÜAsq>µà#Q'îG¤øH±©ëÛAßêøvPì€ÔúvÐìÛA+ßª};¨ãÛ¡ªÐ3Œz¾Ôñí ¾oGî‹j)P|¤¾oGŠz-fð‘žØµCA…â‚ÔIp²PQ 9ª¡Æ´ð	¤ÒIŽªMZªÚ_
+è
+>ˆ”yôÂ@$7õD¾É_Ó©¥„ç([¡|ÔZ×Òbt	}éC¬EUåœð¢a?y’a?7‡ý\_¨TûóAµGØÏöóa?/™OærVeAôÞ¨¦M˜Ñ<Ý¶g¹aë–uÿâÀˆãänýÔp%HÀÊd^ñÒþÈ—Wö{§G´ss‘xÉzÄ¸LÔDR™ä3ƒE€
+ü»ÍõÅeºÿDÒ€ìlþ‰°“öGÄøÇðOd-ø'R‰‹þ‰pýR­È:àŸˆ×àß$ËàŸ,Wþ•3øWÊ(èŸ®® ¥aé*LLéZÀ³Ò)d+½Wà8ÝÑ¸+cRð½2x4­FÿD²í’|œëÐ.‘µ¾‡"]‡v1PÚ%2ù3VðŸHå+…þ‰híz(²ýá
+ýc óXUèŸü]O†ü¥š7ç*Ö‘]skjô/·ZÍZ¥žžà¹'ôRÈ]¦—ê]½Äò@Ôk1v-ãù”è_	ÁbxÇu`W–V]Œ^ ¨b¸úÂòý#€2–+ïv±Ã#°«'²À®<N?ûcjâ}ïV†C¹œ“ÑjÝ+a±úû¾´1È‡-¤…P[C¶²8¬­™–t	}é'¨Áp²2g”^`-Ë+l¾®J\t¨
+ˆbë! ‰vŠÖ;[{žür^ëÔ
+,fÚ±¾ ]uÝŠ¨ûÁ^ 5Š›¶ƒ—¤D ¢5bm0@
+°²c•XY]È@ü˜Ã¡xL>Ì</EŒèÆãÁŒÜún@ã&çÍã —_Ã¥hœ€	õ—¨+I(N½ÆµX-f]È@ü5î%#p¹¾Ü ºýx<ò³<’¯ÿè¯½qz³1»aÄìÃ¼UÙ7N ä®Ã[E›IÂMÄ,ê÷ûær[>Æá#µŸI_ÈÈˆ%äÍÄ]\çIKÜEh32Š°ÍÈ(Raž\ÅÛÅsvM€D×£í¢k2Špí³/²NBF7´]ÔC8VCÊ…¶Ëe(ÚNU§h»Ü0ÅPe—UtU¤×Ò'ŠË}§X´ÒËŠnËã¡h¹Xò…œ‡µ"íb“/„C›/DdÎ.´ùB8´ùBDÖºì‹tí²/²µË¾ÈštŒ"\“váœ/Dþ[‘v¡ÊR¾T³&tó…Ì­©ó…”f«IºùBJ_è…:ùBtÿêõÚ|!yÄò2}RÒN9×§èM t•Ë~j—ý$¥ò9ó†ú¾/-|‚Ë¾ÒI9ç«6i©j) +ltúX&2¾tîŽGî×wÙÏ£øµðiõ¾¬²ê…ZµÖµ´˜]B_úk‘ÝÞ'kñr¨•jþõ4.hõE@«üníuërÀYœuÀYGœÁ?¾úó";üð9Ó¸›^Qb´ïíOxv—„NÉòÍ	ò2e—ÔÀs-=±“ÕzvƒAôÖ€Žþ°ƒO>5ÙÒ!zŒz»
+Kí”Vã;ÈYµ9<<›0¹²äÑüBY®¹­¬Ûî’†æPÙugI'Û›GçŽ{ùN÷ËtÁÝyÐÚ)›¹é‡2BFZ€§Y‹b²qË6¾?=Ò’ÊË‚Þ6'æx2äGöç.zÇ.~êA¾^÷¶åZíÉƒÆÖ.“ŠŒ—¤×½~ókx=ž9ê£žS;î¶#«z»l£³¨®cü<Ã ¯ÆÄåˆ*6wx¨ÿ°ÍŒ nßjJ«(ÆXÖì~·ÅSÔQšƒs¦rq»¼?Û“ä»ìöwË%bw@çÕ{üæ}|·7¸!—Cìvnö×?Õ¡WŽëq5qöÑYb9}	:›58±n	5‘–o bÏ0ëÿ'üÎB
+endstream
+endobj
+
+59 0 obj
+<</Type/Page/Resources<</ProcSet[/PDF/Text/ImageB/ImageC/ImageI]/ExtGState<</G3 3 0 R>>/Font<</F4 4 0 R/F5 5 0 R>>>>/MediaBox[0 0 594.95999 841.92]/Annots[60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R 67 0 R 68 0 R 69 0 R 70 0 R 71 0 R 72 0 R 73 0 R 74 0 R 75 0 R 76 0 R 77 0 R 78 0 R 79 0 R 80 0 R 81 0 R 82 0 R 83 0 R 84 0 R 85 0 R 86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 91 0 R 92 0 R 93 0 R 94 0 R 95 0 R 96 0 R 97 0 R 98 0 R 99 0 R 100 0 R 101 0 R 102 0 R 103 0 R 104 0 R 105 0 R 106 0 R 107 0 R 108 0 R]/Contents 109 0 R/Tabs/S/Parent 146 0 R>>
+endobj
+
+60 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[61.5 498.41999 77.25 508.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi)>>>>
+endobj
+
+61 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[122.25 556.17 126.75 565.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-tobb)>>>>
+endobj
+
+62 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[93 546.42 125.25 556.17]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-tobb)>>>>
+endobj
+
+63 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[95.25 536.67 119.25 546.42]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-tobb)>>>>
+endobj
+
+64 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[84 526.92 134.25 536.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-both)>>>>
+endobj
+
+65 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[99.75 517.17 114.75 526.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-both)>>>>
+endobj
+
+66 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[87 508.16999 129 517.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-single)>>>>
+endobj
+
+67 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[94.5 469.16999 121.5 478.91999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+68 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[141 526.92 187.5 536.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-normal)>>>>
+endobj
+
+69 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[150.75 488.66999 177.75 498.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+70 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[252.75 536.67 303 546.42]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-both)>>>>
+endobj
+
+71 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[269.25 526.92 284.25 536.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-both)>>>>
+endobj
+
+72 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[259.5 488.66999 293.25 498.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+73 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[309 584.67 359.25 594.42]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-both)>>>>
+endobj
+
+74 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[325.5 574.92 340.5 584.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-both)>>>>
+endobj
+
+75 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[309 488.66999 355.5 498.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-normal)>>>>
+endobj
+
+76 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[315 478.91999 353.25 488.66999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-tobb)>>>>
+endobj
+
+77 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[321 469.16999 345 478.91999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-tobb)>>>>
+endobj
+
+78 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[319.5 430.91999 346.5 440.66999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+79 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[365.25 652.17 415.5 661.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-both)>>>>
+endobj
+
+80 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[381.75 642.42 396.75 652.17]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-both)>>>>
+endobj
+
+81 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[372 604.17 405.75 613.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+82 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[365.25 526.92 411.75 536.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-normal)>>>>
+endobj
+
+83 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[371.25 517.17 409.5 526.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-tobb)>>>>
+endobj
+
+84 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[376.5 508.16999 400.5 517.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-tobb)>>>>
+endobj
+
+85 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[365.25 498.41999 415.5 508.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-both)>>>>
+endobj
+
+86 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[381.75 488.66999 396.75 498.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-both)>>>>
+endobj
+
+87 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[375.75 450.41999 402.75 460.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+88 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[368.25 364.16999 409.5 373.91999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-single)>>>>
+endobj
+
+89 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[436.5 526.92 482.25 536.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-normal)>>>>
+endobj
+
+90 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[423.75 517.17 488.25 526.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#mi-tobb)>>>>
+endobj
+
+91 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[439.5 488.66999 473.25 498.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+92 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[62.25 189.41999 76.5 199.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri)>>>>
+endobj
+
+93 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[197.25 217.91999 243.75 227.66999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri-normal)>>>>
+endobj
+
+94 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[207 179.66999 234 189.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+95 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[252.75 227.66999 303 237.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri-both)>>>>
+endobj
+
+96 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[269.25 217.91999 284.25 227.66999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri-both)>>>>
+endobj
+
+97 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[259.5 179.66999 293.25 189.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+98 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[309 270.41999 359.25 280.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri-both)>>>>
+endobj
+
+99 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[325.5 261.41999 340.5 271.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri-both)>>>>
+endobj
+
+100 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[347.25 184.16999 351.75 193.91999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri-tobb)>>>>
+endobj
+
+101 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[318 174.41999 350.25 184.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri-tobb)>>>>
+endobj
+
+102 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[321 165.41999 345 175.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri-tobb)>>>>
+endobj
+
+103 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[319.5 127.16998 346.5 136.91999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+104 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[365.25 208.16999 415.5 217.91999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri-both)>>>>
+endobj
+
+105 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[381.75 198.41999 396.75 208.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri-both)>>>>
+endobj
+
+106 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[436.5 217.91999 482.25 227.66999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri-normal)>>>>
+endobj
+
+107 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[423.75 208.16999 488.25 217.91999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#ri-tobb)>>>>
+endobj
+
+108 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[439.5 179.66999 473.25 189.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+109 0 obj
+<</Filter/FlateDecode/Length 5961>>
+stream
+xœí][äº~¯_áç¢ˆ‘,pÎäLž³8Àþ€l2Á¢'@fÿ?°m]l—¦ªº«º«ª}^æ4Ë–E](ò#E:¤8þ7øÁpÍŸÆà"ÄhÃß¾þ}@RÑ‘†½ˆ‹q àL?þ~øïÿþuø÷`[œþoz÷¨aúûoßÎ”Ãà".ú‡ÿúË°%þøvøã_høöbä`0I_úÇp¤h(ðº!Ùæ)›§hÛoÛâ¹-ð\hÁdý˜‹Â:¸¨’XQ#gâo ˜%ž*S#MC¥%¶¶D;òdbmC¤cmò±69·™8,ÔÄâæQ'†<8Mœ8eÀ‘ÉñÇ·ƒb¤ÓéÍéïÔ§¹{°z`œJ_ƒÌ¿¬™&zñŒ­›™f¾}Ãºi)´ÏÐ¶;›þð¦?¼éoúÃsÒØBÙ°zhZNmC"Û¯±Aœ(íˆé†d›§ÆÕ²$Ñ¶-Þ¶Å¹­/²~,uÔü CðVæzMJ“»¡Ùö¹4y›æŽ´ÇGÚã#í¥±_ÓÒX¯i~Þué]®àõ3Ó–ÓÕ"^?5ol]­ãÍc¶imÕcóæ×ÕjÞtmÛ7>Ò7ÞöôsßVËzýÜ,Dtµ²Œmô´ZÛ‰²ZÛ+’mžcI¢m[¼m‹s[ëµ½|ÌùÔsÇj<8òÑFù·!þøvøõ÷Ã¿†Ì‰¿ÿã ÓI›þ‰Ãïßòêå?‡ßÿ÷ âÈ‡˜Î\?üþ?ÃŸ¼þòëøKtÀ!BýÐ?¨C‰¤¦ù³éðÎ)•W@ó/dl(Z£ü[ð°ý>ú¨BþÁ{`‡ µ¼aÂåûCæû_ç¶¢µÊK¿Ëúçß2û¨¢¾i«|E=	ZØ¾â# T!ÎtÑŽ|ƒ"X¬,|Éß äÏÉÜF:+ýáêòþ³¼”•øezã·ßÎ›Ð0®³Á!Ò¤žlˆÍÊõNÒšŒ¶X¾ìÐ’.Þë´Šý×¯ó’T ,Ãe¿MË;8Ï
+u=ÂÁ Ç†n¹»§:ÁbiWzôS'òR.šER^ÏYp‘@}]yœƒS4ÕÍôŸìDpS'ˆæý<ïšàP<Úzæ‚OÖ,À_òêSÇ/î…8Š^Æ	a™ºÑãL¿ü:/Æ$S¬÷Y¨°ƒ€×Ý;Ù —{lž–sÇ|¤q 5Fú:sT“d:=i'øt/ÔiœÅ©"¹Q‰P¥~ŽO[¿|æ@‚9lûÐÝ]ZO/µüÐíuFèØGðT÷H˜š"GEAÖR*8#©ÒöÕó°]èÎ™Ñ;=,eéˆB ú¡'uÑ˜ì’5#.b`ªûÊµù‡$"­¾ñØƒCÇ]mµü9öÔ¨VùŽ„ëæXÚöãê‡ÎöDìÐ1Î3Lˆ¸ÌWsâŸs–GW¬u?×šþ¤þyüÁœGJŠx¡‡Ü’'dÝ¨¢Á!²gÞ¨Âì¼q ãíDBDÕxÅS‚Úó¾'k~¢ÈÜçÀ*¤ñôÂøuyñ™Ïøã+¦¯Œõÿ·®1rÀ^h_c—¬±nÖ¥òBó_sÇ‚xŽ§šÏK“-’°œì_v‡¿'ä.?:kâ'ûè½åeðèd———jÕÑ;Ò7.e(R6"¤“ë¬’£ÎƒI£TCYó7Þ}¡‰×bX‹î4§èë)Ìý° Ò KÝ]›Oš„DœØàÃ„lˆ?¾¥…!Áúlf¤Œ€Çãã˜²í$ÚÛ—·C‰+ •Ái¥O¾‹1÷‰»šSpa ä|™UgAR¢#ÒŽêJÏÆ`pÆ„êˆsSÁ4a?ëÃ›!1l¡D!ld6»Èä7ˆ_pªž=lW…&Žù1x9"WßÎû8/ôî8²ÌÇ†˜åi–7LJ‘68DpÞ‡€td®zÑíwA‚ßj;EBmf«ûmŠ³idHc‘§Ùfºh'™8%e%Šäºû¨m=+Q/ï&››ÁT]˜þºfgÛoà¬iw¡+ßQÁ{ºFW”^,Ñ_'0}úîÈ›É@è®=xíBÆFe>õ€P4lðì#gÁñ±øÉ]Çâ21Û_²”AÞÊH…ÿzøëÙÁ	Ã¿Hž§ŸòÃßW/¿Ì*8d#%¿uœZßýç4Òœ@ªô;x2|?‹c/ÉáTÉ/2xBò	½,é›Fþ9Å]¼o1:ðÞhÅ›%=*xKÞrËDÓH‡ü¼±Œz%¯æ;‹Œ²ìVKn˜hé·¼/s¶d™ãehÜ³i×Ä8ˆfŒg1—ìšó»x¦Üš;x–ªÝ·|LÑ,A½W>b5B4Dkmél¿Ó5M~SÅVô„ §òŸà‘_^qð¨ãÙ¬ H¾n7ëW=|Ú@Vê^o)]ë,Qq:ïµ_õ0¹@ý™ÍYBBp0µWÕ~Ê'2ÊXA{_¸8ôˆêÃ«õ..ÓÃÞqN»æC.Ì
+B* ¥¹oÃÅ˜ÄÖ¸”_5r‰é
+žÉoÅC`ÞŠ‡M"mâ:Ž4•Åƒ/Qx+V6Q#<‚·Ó–Y×ÈËM6ÙÌé$ž‰‹ÍÖƒnÿúƒSÁñ,í:,È•O¢ðë4ÀjQ6syšUN&¯‚™×Æ¯P†~?fÀ)ùè@í´å~E»µ7ÛÙn½G-š‘’£1¦ˆ3fç£&mÐ	€Ä–ü² ïB’é‰Ü4Ò!7ÜTã8X*‰kÜûWÅJßÃèR@°mèÙÖ¤Æ*”`c9¯ZÝÀ•*Ÿ®uz˜¸YOÉì}v0dç€Œ ^ñ¤L¯oô­×&Ã¹b¡ú?âàpVÙçø+˜0/r(ˆFGëóëôQ¸ù¡ÇRQ;|TÄêT=û\ŽÃ$ì“‡wæ¨!¡ñ£\‰veôOÆ à^~ö†“ÎuãJ”×»q>Ü“}rÀ	ËKìqø_	ð†QRVüî!ñý{Ô“„ÄEŸ–Üµžp…6¶äžjéßµ@GØ Wà	µZvßÖö¤"†Žœòg»&Ž‹ÎÄ¤EJ.¨¥«2ˆgke ì`ðìöüš*0V@”'µè¢›ñ"’Ý §ƒ*ÅÕ“x€…'‡ÿ÷ƒ°¸éöR¥¾,¨ê]Àñ4j8J¬ïßö„B..t
+þñÌùŸÐ¦‚ÈW|òüÄŠY[¿OgÛJŽ>«ÈÈCÛö€~Þ©±ÙMû:8àVHÎsZöìf£žþüåÌ—Å-¢§vTàU¨ j¹8Y –¸–¾^ÕÆ$ÊÙAº\<|?€ç˜.-lé/KzÒ¯$éM;=zÓÎ»Åë xp‰eÍ`º6>Æ5ƒ½e¤m§GÿÅœ¨_O u¦(¶â¯¥/ø¨ÍtÈ[în£:'ñ™¬Lš‚/(iÁ@ØÃ’òùv…°$´É›–@¿ÛÄ$Õ/Ø»$õãO|‰œ¾êJwÞÁ®óMT`ûXJÌ·Õv°ëý”/ tŒqv¥«JN0Ä%\µ hkÑÆqê;!^ImÈvÁ§€([Üðz€s»á ãAÝ›bý›$gª½›–ksõÂ Ì€dÁQˆ£¼#C±¤'$CøóBd¨ÛØ¡‡FÈÆm2ÃîÙ±£tN°òäY6‰†×u¾h@·Š Îë ÁXË`ÔT<…¡J†&ï“ž¶³õ³»–§Ì€4bc*˜ÚÁn~§þ¿^¦‚ªý‰×fâs”> ©ñ}±oG˜/I
+÷h–‚e…6æÃŠ}ÊÜWwá*gN¿U
+3$qù¹c©á|>/ÑÛŽu^YÝ& GQ8¥wJ`–xHQPL~M–hKYÒÕ;ãQ¹nÛéÑ›vÞ
+$Jb#X1HA`Z1ØÒŒ4íôèÂ {t1ê˜kxÁ`ÄŸÉz6ô–‘¶}Ëàn`Ò”µë¬½‡è¼"ÐIa
+/H0}º}¬sñ¾#¸SµDö•~}Wi¶·.É¹ò\6'…)´ÅÙRÙè$cæZZ¸w£³&®œÎâpúÉÏ¸¹+«KgË‘”tŽ%FûžLT,)OJ/NAü!–h,Qc;ë—3_®fl½œ3wo7c‹³g7cßnÆ6Þ¤ÝŒ½š•§©ÌC²ÂZ¯¡8beXzZrõµm§¾“×(™”LþÑ.ò´½ÏÞ‘ýÏ…ÙV(jq>Ó§î‚Ôa”‹àÙùrÛ¥hâ’'ŸZúË’ž.ÎàDoÚéÑ›vn»™œ¡M®:’x˜MØv½xKN›˜â[ŠÈï&¨š”ÉöË¡Ëz“œ‹/<BÒÀ¾¦b¥>Íå‰’à'”¢øA÷¸ª3,yË)'›tÏWEÌ©lD²UšD{\Õ­è€;B é M•NÒùÌÑEjÉ/KrJè È#¹i¤C®ÜølÎ7Qõñn¶Ý—µiý÷“z·Ìvò
+¬šéü‹BO‹Us€'ÃªYxÇª{Xu‚w¬z‹U—q¹@Ž@ñçèï«.6ZíàC`ÕÌ©Úo¼Z¼']Gq—ŠýîHó[fÆ0ŸŸ ]â²¬Â©œíä™Ú\)¯pû‘=¶ãš±L”Ý_À·ŠíX|äŽb;8à|ü×nJf§DºÅº.çf«LY›&wè“.œ’6Äžn¹@Î”T&éÇÍ…¬+É™æ#9ôä“ß™Ju<hRvË˜\ ã¬„nyû¤˜ §”s@>&¶Ét›vDàÈ±>Í5ï€Àb`æKRedÎ“íÖüùæ ©ÆnÝS_ÏnÝ“_ßý+¤7m¶câ([f*^Ð›ÄÆ‹vzô÷ÊxÌãÝ¢)þùñ/z¿ç;~]œ+fgrš½ç8)!p!BÄØ•rÐ€¥m(èSÆ,m¨/j*Â<ŽÎÙ¶½¶rã-hs±¹ä|¤©¶çÊû´Réð÷QªËvƒ ©Å2qÏR}N‚eÁ]9yU%¼
+'§òß7Ç¬›à;f}]Ì:Åiß³n
+ÆÝf}yœŠY—àÔ³¾³n²æ<9fÝdÓùÄ˜5'5bŒò°v»ÖñÜ|Ã¯¡Œ'ˆHã”ÙÞ¿23O@—˜ÕÏ@×¨¾ç  K¤á@·gt˜“=åÄ‚.ôœ"¢Fgž/J¼‹f\!ï*,-)œóÕ³ÚÁÇÎòÅÚ2s™» FÌííî‚ð·»Þì.žÜ]p	dÆQ*!„R­çº˜Aó•U ƒ¸(`¶Û=b»-.ÅpºGæL‘ÉÌg=²€?Ð®ùqËP½F­¸Ç5@àçŠkakè«•AöÈ†ŽZY†æ5jeÚÏw­VÖ>ZY˜9_­4.I”lOûS5ðˆ0ûxïôÇPŠÝ¯ô)=ðg[ëþüØ&êP—U²¿À‚8N¥e4ICnƒFšF:ä÷
+%	^rjë%Yô~%y[7¤U—ƒx×¡$ÀÅ@¼Œ$1!,I*±ièß+ŠÄbONƒtwœ«LÊ‚ƒ§'Yïþ.wÔÑ=²ƒ†Rç.Åtƒ§œ›·D„ìí3a-›¦æD|H‡öfúÛãÙüØwx0šwÓµú&¤©wxU?¬¡Ö”õýc´wJ|L§ð¸9³tXËÁ^:l“ÀÉ^××…M™yù¬¥Ã6MýD>2Fœ6‡ÍA¤5˜kG‰óèðh´iw”x6S}Éìipýqµ¦¦é©”3]k¤‹œv÷jWÂvžÞ8}$è°VlûÃÉÅœ™–›;8o¦t½x1öNÊ+ÚWàiÀ”Ïø„–£òlMG\˜I@¥ðé¹žó5}ÙíGŠ‹õë<²š
+Èâ÷Çjhó¹¢& ìVÝ>Óï )[Øl¬¾âm+–®ïî‡Ÿ¹N—lô>ûì$êƒ‡¡Ü%géT©à,Íé÷ƒI
+£Š¡!¾,ˆæ(¤äà‹×Ëë75å áãU3x4ßBÛy¿»^%ë‘-{¸4ô,æ¸uÝ±Å³±Eˆ6^aÔÏ`´\Ü¨ºÀŽ1ÞúdŠ˜P@”5€³42ßfàPØsC}YRÍ%9ü²là(±¼Û³)Æœy^/‘ö¢ÿ°ÖfŸàÞR	,žxÄryTõ|]ÿ¡Ã3ttÈ¥·´Þ&|dðbÈ	4î7—6£¹žîàa»’•4¹ddOXõVÛ_C®HÙmÿ«yq½ŠSoÊ†‘äy,(æ9:2Ø_Vds$8>-éK#ïW³<8Ž$aÅ[ôÎ(¬xkÉ•‰E#òGð&æD}\²A)Š-Y[š6ŽS×ŒÝF;Nòrä•hXŠ~Á@©ü½g¹Bö4rÓ»Mê—ú…’¡úã±,òèf7Íå`¦à™ùåÌ:ß‚QÊ7FžÏB).êÏz?m#C\ ZÉ=šòðD[ RKrF¯–m§¾¨…õRnµ0vnÁì±sãÉaŒ°× a(V@ Ï‹„©Ì9ž·É´³w ìèQmT
+æ¿æd
+@Aü1–:—-î×J¢Á&ÑP8½@4àìá6wxs-äÛ}µƒ}sš$dˆV|åo.#GfïUR‡wpó-àfº8Ÿ—‚{`ÓÕ«185Â¤H‚‹é²ó÷$ƒ_“Ú_Vdsœ”/Ë6ŽSKï‡þ‰S6µ%g„’>ã%grÃCÛH‡ü¼±G£z]ñ1fV¼µäÊÄ¢‘yÍÛJhSCd„á‘ÍÚ{¿ÃšW„5)X‰ht#dsñ¼#pS5_ä­ýº¼p¹Èùi]žËÂl
+—‹Ú3˜˜Már‰°›˜½Âåêyµ8R¸¼ŒËùr„bAûAîÐ %ÁN–>DáòqR`Ùó³óv5F«âÕjÈU£UyÈy£ÑÊ2€†‡®÷³mygR¢Âƒreõ­m½¨:åàšÛ–&‚!¨
+ÎÆo )9Â©R_VTs”ößËª‰9·q[³-ÍØ.îø‡±ÜZfñž3]h>3s·(¤µøBÀxÈœKiï ­8¹DKò“©¦q%9ßœ±|_Âü“‡’¤ôusÉ9ƒâ|²P’DG7ií	¾I¡öÏx')>“§.@¨èñg?hÐ!O€Ð C¦~G‡zèíèÐt¨ŒËrr­Å{W ¡œ ¨vð!Ð¡¦>O,¿c1o¬ÏÓ„¯?" s—€F`™³B`ªúmi|?@€dZ‹iC~Y‘Í–ÑËª‘¹4ò~nö >'ÀŠ7ñÎÇÀ²â­%7L´tÈÀ›PJy›Jl/x0x\ò¶ W&tÈkÞnUþ½—VäŒ"X0@{ ÁÉôUÕ±•ôöÕ±››1HP«c×n½¢*X“²î“™ŠMU°ìÿÐ¦b©
+Vîì†â‘ª`ºç{íU«—6^Q¬Ü¸+c±©
+V;øØ±ícU°zåUÁvãóÙ«‚U“øI«‚µù:kõ¯6ãæ‚š“s.8J|ŸŒMA­LÙ¹èýž³óÍåÀên}ˆr`d!WþZà
+±ÂíûÇ©ï„)ÔRZ	Sxìb`¨°{˜À”¦X™À×+¶ÿ˜rI1°&ïÇC¦ìÅÀîéXœw-Òš”²_‹¬&-µ¤/iÞ?F{Ÿ„&M)­Mh²à`Oh².vyB“¦ØÓ&4ù„ÅÀšÄ,;8¼)V`µ^ë"Žç+Wöb`·,Ö\Mú$ÅÀ’bòÿ°Ø £
+endstream
+endobj
+
+110 0 obj
+<</Type/Page/Resources<</ProcSet[/PDF/Text/ImageB/ImageC/ImageI]/ExtGState<</G3 3 0 R>>/Font<</F4 4 0 R/F5 5 0 R>>>>/MediaBox[0 0 594.95999 841.92]/Annots[111 0 R 112 0 R 113 0 R 114 0 R 115 0 R 116 0 R 117 0 R 118 0 R 119 0 R 120 0 R 121 0 R 122 0 R 123 0 R 124 0 R 125 0 R 126 0 R 127 0 R 128 0 R 129 0 R 130 0 R 131 0 R 132 0 R 133 0 R 134 0 R 135 0 R 136 0 R 137 0 R 138 0 R 139 0 R 140 0 R 141 0 R 142 0 R 143 0 R 144 0 R]/Contents 145 0 R/Tabs/S/Parent 146 0 R>>
+endobj
+
+111 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[61.5 491.66999 77.25 501.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of)>>>>
+endobj
+
+112 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[122.25 548.67 126.75 558.42]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-tobb)>>>>
+endobj
+
+113 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[93 539.67 125.25 549.42]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-tobb)>>>>
+endobj
+
+114 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[95.25 529.92 119.25 539.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-tobb)>>>>
+endobj
+
+115 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[84 520.17 134.25 529.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-both)>>>>
+endobj
+
+116 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[99.75 510.41999 114.75 520.17]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-both)>>>>
+endobj
+
+117 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[84.75 500.66999 131.25 510.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-bothlim)>>>>
+endobj
+
+118 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[94.5 462.41999 121.5 472.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+119 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[252.75 539.67 299.25 549.42]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-normal)>>>>
+endobj
+
+120 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[252.75 529.92 303 539.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-both)>>>>
+endobj
+
+121 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[268.5 520.17 283.5 529.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-both)>>>>
+endobj
+
+122 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[253.5 510.41999 300 520.17]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-bothlim)>>>>
+endobj
+
+123 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[259.5 472.16999 293.25 481.91999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+124 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[309 572.67 359.25 582.42]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-both)>>>>
+endobj
+
+125 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[325.5 563.67 340.5 573.42]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-both)>>>>
+endobj
+
+126 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[347.25 486.41999 351.75 496.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-tobb)>>>>
+endobj
+
+127 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[318 476.66999 350.25 486.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-tobb)>>>>
+endobj
+
+128 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[321 467.66999 345 477.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-tobb)>>>>
+endobj
+
+129 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[319.5 429.41999 346.5 439.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+130 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[403.5 683.67 408 693.42]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-tobb)>>>>
+endobj
+
+131 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[374.25 673.92 406.5 683.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-tobb)>>>>
+endobj
+
+132 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[377.25 664.17 401.25 673.92]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-tobb)>>>>
+endobj
+
+133 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[375.75 625.92 402.75 635.67]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+134 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[366 539.67 412.5 549.42]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-normal)>>>>
+endobj
+
+135 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[372 500.66999 405.75 510.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+136 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[365.25 414.41999 415.5 424.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-both)>>>>
+endobj
+
+137 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[381.75 405.41999 396.75 415.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-both)>>>>
+endobj
+
+138 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[399.75 328.16999 415.5 337.91999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-bothlim)>>>>
+endobj
+
+139 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[375 318.41999 403.5 328.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-bothlim)>>>>
+endobj
+
+140 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[437.25 563.67 483 573.42]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-normal)>>>>
+endobj
+
+141 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[442.5 534.42 470.25 544.17]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+142 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[441.75 467.66999 480 477.41999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-tobb)>>>>
+endobj
+
+143 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[444 457.91999 468.75 467.66999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#of-tobb)>>>>
+endobj
+
+144 0 obj
+<</Type/Annot/Subtype/Link/F 4/Border[0 0 0]/Rect[439.5 429.41999 473.25 439.16999]/A<</Type/Action/S/URI/URI(https://semsig13-tech.github.io/TDOC/%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-cm_15/%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cm_15-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-telarm-lite/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B9-%D0%BA%D1%80%D1%83-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%D1%83%D0%B7%D0%B5%D1%80%D0%BE%D0%B2#%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%BE%D0%B5-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%BA%D0%B0-%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8)>>>>
+endobj
+
+145 0 obj
+<</Filter/FlateDecode/Length 4329>>
+stream
+xœí]ÝŽÜ:Ž¾ï§ðõ£á?%`°À99É\Ï"À>ÀîN‹Î “}`!Û²e»Ôåê®êtUœ«4]¦DZ¦ÈˆSÿ¯ƒº?…êÏ(¦»ÿúþô¯'bÚ‘¦À®YH‰¨c@Ñ”ºÿóôŸÿÖýóé_O´ç8üo¸÷Oê¦ÁH3Ã]´‰™»@S÷í¶ÄßžþüWî¾ýßv˜(uŒ]Ô<ÔßŸ˜’ëDBð--nGºýŸà''øIá‡ Q£m~,’tÁ´.H½ˆâoOïvÑ‡[GBžÑ89\ÿd˜mÌbÞÖ?õ±øUÜ°5TÿŠtÃkÔYý+>1­í¼d;/ÙÎK¶ó’2¯¬i,ŠÖõÏFÝ×ÌÌN¨” ¥V)”Z¾!ÅÍ¯²V$Þò’-/)¼âØúgýDó_ZÒvê¸ùÍ)iló«“n™”zËí¤&NLí”v¶ÜNjlËí´uó»šÍ«â„n5¥Õ²È”Õ²X‘âæW½2–$Þò’-/)¼ÖËbù³ Ñ¸œ­b bí­É†øãÛÓï_ŸþüE;„`šmyì¾þý	ŠÙ&cê¾~úÀ—/ÿÞ}ýß'ŽHHÔA÷õ¿»¿@ülý Ž’¼\@ü4^ˆH@=öôÏ_ÏNB,fÙ’ê0	$Y¦»Ì<½\`tÀi°h2^pŠîºžÜÙIh &aq˜„ÿöûÈ’$Rœy¦ñ‚Çä8] ßÊyâÏÂ'°þD¦Ñ’Ì?Ó“ š0Vz'/ &¤õôÎÎ9”Y$ŸˆØ^="¤Á) É_F	Ô=*ðù‡vFÁçgáÁÓ¸¨\†i˜•i$g&·y8<ýØÚó“ŠÄ¨žCóíòñ¡y 0I>]hÎ€úÏïˆ¬80&sœîˆŠ8Ù¢¾ù9lºâNÍ$Ù¥–ié˜£ò<Ðƒª…ÌCŠÂñ’5c!‘
+Ïï|‰ã…l"ã|Ç}+‡9õou¬Œ´y,Ã	0¦ÉHûŸÇl¢â›mi;«o:Û±A§4>aÆ,ÓóJŸÒ^ÕÄ€ºÜ8šf­9\[5í‡úG! ÎîÌD×Â	˜d¾¡ÚTI@dÞT§]¢(FÙ>HLäž®¸Kr½ß·lÍŽ€sVqcOçÆï£æ0‰ìPüéÓvÆÚ›ÿ[×˜ 0>ÖØ%k,a}©²ÐàK™8²H:¿Ð ,M‰‰MììüÚ+°©þ–‘»|h¬‰Þ£÷¶—
+ì°——zÕ	z¼ïMK'+›ˆ•øì:kïää£2S2œïø;Þ}¡øXNÝyI	"/Ö“ŽóˆŠ–R<ûÖ–æó×§`˜¬1vÁI¬`Cüñ-h< ´a`ár`”.H¥8 +ÚYÀaÒ[ÝÛ,¢[0FêòzPÕ±LKšþ“f8›Êœ>C±3Ÿ°yLq^ï%$Ô…	u¾@4²Òè”ŽÕ.!n—¢%WÕå–„!JµH‹ßê¸]ž%–B&;a‡Wc—·¹,÷¦Å†ÍŽˆp0YaçÄ4B€*ñ‰—q5‹æ¼g(DÁ öy&gˆ½zZÍ±9RTdO“U-‘ÓEïS´àÃ;DÄÒÙu_¥w.×/Ÿ¦Ä0B6$Ö	MWïë1F¯`AÃoyMƒz±]Ù„<n/›fð8\ÝhVÄ‚Ú¸÷!“¹ÒŽá´.^Ø©g]\ffÛK–G¨·dÿöô·Ý©ÅîŸOÄ Aò¥òãï«›ŸÇ¿™	PO)w¦Î÷þã‰]wÈLA-²ußŸX,XÎZÍäç%9 ‹=¹fÒ ÏLþ1dMßA¶C2Ž¾’-Æ€Fˆ+Ùjr%DÍ¤Aþ	²‰õÞ¥ÈR6Q	1	ÙrZò,Ä‚Iƒ¼‘m_¶{·e³ÝÜ¿³ù­qêÌÒ3˜˜KÞšýSÜi·Æ	ž§æécÙ¦x´¿è .'bÇì.#óÚ[Ú}ºf Òf5EŒÀ„v>,•üôŠÇƒÐ¸1ô™ð›xìõ Rœº×ÇK×ÚKÜ‚!|5¯y3Ù¯Eö@…QŠa¶âte-.ñòü1jQÝ¹òÜ¸âå±}ño½m¢-¾×iñùÚ‘]ŠÙ‹–oQ<ò23ÝSx.âUûÝKlÈ‰…OÀ[ÂQO¨ZÅÌP¶GS´Äq«bq Á’Év¬Â¬Êâ !ÄóÁ^3n,¬ÎG1ø`ñ™¨XŒ†šók+gFIÄ*àq†Ä [×=o‰©=Z"Û<Ëó¢Jp.ÕÊ¿Êå¶ç1"Y9ù‡ÏƒW…[O»„ÂÑ1âlÏv¨NA!¹g)¢¥šü¼$gÏ4RïÉÕLä™ÉM<I9f$–Ô±…zÿøÞÝ4÷¸ÆÎ	c<ŸH(V?› gÜãëlY³"æ«ïÑÂ°wLâíÞ;„C¯}ÃÝ˜¢:8µéóJ`X§ƒ
+NLhQO9ï·(ñ)ö	ÜdD‘OdLÖû×ù­ps¡%ÒäBr¢9[»{_Ó ¾ŽV$š¶DX%h.GY›6ú41áË·Â–:yo~Øfí¤ôúüÐOO‘Ÿ]È)»1ƒa(~!Ê§}wÊ&	²ÿfƒ^Ë|d+Þž­ /UŸ÷ž¯¸(à¥âæ­y üÃµ£ÝÅºŽ›<ãäzb7ÛêŸ67(Øý™ õ¡k­ÄŒ–#dH¢K‡”(¨Gäîû‚¤ÀQ”júóŠž°õôšO‹>óy7X0F±µ€	BŒÈº°¦W‚,ø´è?E@Ëh	¤•|¨¢“Å•|z-GÅ¦AÞHw›À*o—%ä!7wØùB€x çÅŸ¹zN‘†ž³*·ÁÎ«!ðã ç8å“§y½9'£Pånƒœ/‘9oquìƒ‰Ã*½²û “©Ü£€în¾#á¾¤'Ö‘áƒçdi¬À­“p~k)	f,<—/`ÒÁÅ#Ì/{Š5ýyE!y„^óiÑg>·uòJY³å”LLp_^^-A)kl—ÇípÁZEäk(¬ª½ôÎ¨5õÆpÊ¬íß€bö*3Lv"1ñ‹ ðäSöÂðð÷þ5ÓñsFáÀßçu8;:g'Ï¦!Ž¦aÊÃì7VY
+“rÒ M£ø¤Œù”±'œ-Cu¤xû´^* ?3fåS®Õ›G×Û…Ì­CX³ˆlàÕƒ—¢drÂmlGÝgž—e¿»1ÐŠ¯—Êf% Éa~WÇÛ\Y‡T9¡ë‘	yS&„Ê~™çûÎ„|<¯›ƒÇÜV1¯pËõÈH‘ƒçx´¦?¯è)€æ³mÏK6òÌåýPcf.ÑãJ<&ËÛ_”•xz-GÍ§Eÿ
+PHÉseÿRÀDiÍ¥·Kkz%È‚O‹¾ðF5å¬}ÝÁ]–”O³?*Ê¯‰‰³Æ¾h'çsW­› â‹AøÝqñö&è>f¥ªyí.ƒ-"ûENV8f¬9=BÄÉ¢}G®>ýFGÄ¹mÈ3ži°‚ZýMTv°°ÐË~;’›ÆÑýÆ§l4âœ&xqkµŸ†æ‡‚Ë™#ÿ¶óæ9†¥T:†¤"ÝÛcØÜßàˆaßÃŠåÎvÏÑëuúp´R9Æè×î;°à>¹:Sß}Çü $·zÕ^õ¡›s`ÒÄ…ö¼¢År[ØçÕíòÀá¶[n¡PNÁ¦MÃÄl• ”¬Dv}KQ·Ð-š@,F(éœÜ¢m¨ci;\Ir‰C–Ýš£´dïæKÍ[ñ}´´„Er7ÐìªñÜÜíÁJK.0M’ÂX[x}¾ðJ¶©‚ÖnìÌ.Ï˜2¤WãBû³T‹	ÆÃ…„ñÀ…Z¸ˆ¸Ð	\hÒËvKI­¨}H\ˆC¤Þ1›'x¸HþÃôæÂA(§ß@öŸþ>P“Ê$(UM w}Fó:ØŽ–ºiÐ«÷”\pßö”üxØŽa¢ÀÔY¢à$†ÞÉmwM	+êó‚šFÆZ±hg·mB\0f0¿Cˆg!€=Ä#dAGá"Üâ©GðtÏhêû-$ÙÝ9eì"%Ü:ž%÷­¨r	èc#<‚i8š†èŠï|¼­VSˆÀ´‹)w&Py«ÕŒæJ¶‘3ùyINYh WLä™É7[)i,d¼Ã¾[õü7` tË¾hþ–\-à{H,ÊþÌúcánÙŸ
+;	ÕwËÑàPòoé@Ý¶n“Gòg\Ø­Rc©8Ts)8'µðã!oÂ\‚öy‚÷}bH¼fw‘VäŸðÍåY’wt[{;’§á×k¶–›ÏŽ‘ðš­-F8š­½ÒÙt.ÐËÜlírÀbêÑt — U{¤,ªO(€Å­s€ÜT:Ì6R%Æ¾×IþŒ!&gúóŠž€3iƒŠO‹>ó¹1jcÁxÞî°ÕI-€N #»ŒÃ¹³‹?QQÕ'] £j&õ@GõU‰èØ SsŸèX¯øbÁtLƒ>*Ð1Oð€Ž¹=ÓE@ÇÜ)Ñõ€ŽªwÐt¼è˜øÜ-Ðññ¼zÓBèž¢BêzÌ§‹,sr"?¯È1¤Œ)>¯˜4È“÷k4¢ž†çœèR6ƒìVÂZ¶š\	Q3i‚lÆ˜˜d)›åšR ¥lò,Ä‚Iƒ¼–íFB9§-ÈwØBe!Àthãè¢r….*ÙOšÝê»œ‹AÞÿ»œ/”~Q)þ§K‹Ü«`VØ`V*˜;ºv¶ƒYq;‚ÙÓÁì¤š×³R:~Ô`vžà³“0—³Z:¹a*‘Ü™`ö…W
+KbIQÖ»Èº2®ù‚5AN·Tæ†Š1Ì/Ðù¡ù-‡Ö«6Å²)“½z9%ßm!>íUÙôY9¥Ëß>ÃÛÙ›gÚFeïbS*G&I¯|BG½´7PÊÇ–BºþWQƒÜî{âàüd# ’M¯|F¢ÖYãÇþ"K®ˆM+Ñ_áZ«nÎèÿz®µNÙÃµÎó‡k½q­‡gŽrØµc=tš4³ÛYSJ¥Pjîþö#ÓQ¦®‡p™>9ö/ÝÏO.œÂÉJSž¹¹îû™V°
+æ¦Æ7(Á\ŒÀG	æ«¼µÉC¹¼ý²O½›Kÿå£s‡Ýõ©ôˆïû‹s›'ðÂÒË'û¢KpÏßU%§ µOöEã<ÕÔç5@2€5‹yæqÓTŸ¢”ƒºi öñ}õô±9›*ŒµÕzis6‰q2ö ÝÙ6¬^°‹÷	+¤¾šëîÞG,<ig:¢Rº—ÁðèvÂð)™t)¤¦ ëæí*Ã¤Äsi8?D†IM
+ú0‰ôèbnÿö3¢3t1µµ> ‹G‚.rl9ÖsÎ·ß¹@ž¾,Ô)^¶¨ÙO¨Û”ÏH9hNk6nÃÃ4øR´©A½ê-|-F(ÅQwÙàKs?ñ¸’ä`ÍÔŒü k.kª¾æXs_`Í%¸u
+i(ÊÈÆssØóZØu5
+'2HAJ‘Áåß+Páa[¾ÿ‚ BÕ¹þ fPeÙÿ@&T¡tCçFŽ½­×˜¦sŽg÷¦ûÝŒ¶›ïêõÊñ~fjríOµÕœx,Í«?WÖÄè•u½x1¶vÊ+ºõ×‰–cÎèÿh«l]
+endstream
+endobj
+
+146 0 obj
+<</Type/Pages/Count 3/Kids[2 0 R 59 0 R 110 0 R]>>
+endobj
+
+147 0 obj
+<</Type/Catalog/Pages 146 0 R/ViewerPreferences<</Type/ViewerPreferences/DisplayDocTitle true>>>>
+endobj
+
+148 0 obj
+<</Length1 30992/Filter/FlateDecode/Length 9912>>
+stream
+xœí|tÕ•à½õªª?ê_õ_Ýj©ºKýQÿôWK²,·»[–mÙF––üÁ-K¶å¯Œ?`C`bË€að	á2$@(°3Nùl6ìL²šd³8`Âdvg“@²É¤ÖäU·dÉØI&pt/¦^UÝ÷Þ}÷Ýwï}÷• pd/é®¬ùDã* ~ ²;úw­¹âþ Ì“ X>på^ÑŸÃ— ð6 hÜ´kóŽWOÆoàöh÷mîß³ L ðs PoÞ~`Ó=7üŽðË Á7†6ö	Wu`/ 4mì×ý¬h Ö@ùÐŽ½û;~%ú –ß	ùÄöáþÐW« ã/l/îèß¿K÷EÝe ðk wöïØ(r-ë È÷ ðó»†÷ì¼(Vú~×î»îÛßÜÀ„ à“€€““`Ð¾¿Ü
+*` ÖÁN ø¥vp€@@É{i[ P=0ñ
+€ö¡qû¿¹5•ôÉLÐ¾¦<A×CLÔ­7¶üp«•7ß:põjz}]º{Å¸}â_5•êR à¹`O ÏÁQúópŸ"c ¹“´o®zòmîSäìäÛ¹‡^ëÄÛ€àîåj°4%ßƒ›hÓŒ‘c†%{2³ƒ½:—ADÑÊCðª˜€ø }GÆh¿ t|¾ÝÕ;ŠxkßßªA¢ŒRF&Ò.ÙÑ&Šr(»I¹´Wfüý2¶HdFÊœ(B>|BÇóáVž÷`Cš¶®Ì	Zå13ZŽGVöÊÉ#½£<ÉŒèÝ—Y ·˜éëëëû2N–Ù[F9Èä™¥C¡Ü[(¶‹Tßª@L BD!õ0Ò°ÖÃCð|…5±fÖÊºX‘•Ø%ì2öv¥hœTÆRjTCókxX‰­b;Øù“o`‹P‡ë&¿1ù2ü?m+Ü#L³nüµñ3 ã¯ Œÿdü5rülã,½\p~©¦:g¨V6ò§T"Œ«¨ž@#
+hF«ê'hC;:4ÿXŒn,Qb™úêeÕ?CŸú'(¡ ¬¦Òa5¿ïóóðùBÁ ÷Ê`¤P&P—Ê,”Bc¡ÌJe¨Ž¦¡vÃvØ{abÐa3ìƒíÊóË`#ì†=°†a'ˆP­È´
+êÎ«'žWïÝ<Ø –)s÷~}Í¾›M›†aØ`7lÍ0{A„¨‚j¨z`6‚øž:a7ÃVØJ…°öÂ+c¢:B[Ú»`4C%TÂf¥îìƒ‡†ÊÓa†Í°6Â&E{aTÂÀ¬þ* dˆÊbvSLÆ¨8(Ê/vÊl`µÌ¶­éõJ^÷H¯(wvözådŸ[”i©±¯O”‹Úúå½-jå*Z¨¢/vöŠ›Ä‘‘~QÖvöfÝ¢,ÒwZZj ¥†¬;Û××ç–!Ò×'ÉÐÙ»±¯/&3Q±M”Yÿ (séÎ^™“R2/¥Ü^oŸŒÙ˜L¢’WòŠƒ£Ü†”Hßœ(B&ìe>-Žˆ#2DF«8ÿÈÊÞl§»¿«¯WêóŠr²»W†ˆ›r_è*&³QY•Žœ ÒÙTLæ¢²JJI¢Rª_f6l’q@Æ¬Ì†c2)WLÛÀ—YØ Òäd¶’d3
+Wª<D¤Q5ëÏŠm#R?•¢2hpSÁÈ¢[NNU&~©?“¯¬ŽŽr\›Œý™˜¬‰Ê˜EY“^J	EY#¥úd-½ëêe­”ê‹ÉÚ¨(›Å/³00"õËEé¬8’å")%Åä¢hGOï¨
+3}å²~£´?&ë¢+{;ºóÝÞ¾rÙ¢<×GGA—¾´wT§KËØŸ’µ‘>Ò2ãOjèÿ´Œ?%£]eâïìEHgeÖŸi·š°W’±ªìÎ¿§U¨ÙÕ„½}²&Ý.kÓíY™™-¹‹ÈsÀ"edLËÐz•É1DGkëéY'¥Ä¬ŒýÏéõEJdGõ\DÞqûúb²1:
+†HL6EG‘^…è(C¯æè(¡WKt”¥Wkt”£W[t”§W{tTE¯Žè¨š^ÑQ½GeuäöíŠŽBq$&»££H¯%ÑQ†^=ÑQB¯¥ÑQ–^Ë¢£½ŠÑQž^½ÑQ½ú¢£jz•¢£z-Š-Š~ø£bVÖgÅ´$c6whY¹<ìÉ¨ìÈþpLFE±]¼ˆP¥þF‰:Ã÷¥p{ûbrhZÒh—ƒamUÊà*f
+bö«pT¬WøŒDA&h\†È;¥ÏÁþ¬âe2­Rãhmá˜Š-bûEø”!Ýß“cÑ¸£%&Çÿ#RÓ1¹2:Ê€Ý/ÆÅvº¾eÆ¿dd¤]j—úÅÞnjY¤Ô‰8¢ÍŽÉUQì2ë—Y¿B"óm‘#qI[Fcrõ¹×b<ß†ÌR#Õå,]²É•½Ï0"ÝÏ0âêKQ«¢N‹#’B--ÊÊlúüÕ¥Æ#o/™tvP’Iº°³WfÒýn™¤³Ô`œ_§_E™H‹úÝ’¬N/’¿¬N+½dÅu")&JfÓY*{Îß/sïiUftD~…	v°³×ë–¼}çúê‹É5T¢(Ê\  ©¥1&×*eµ”Eq‘ÔN;£³U§ˆŒ  Qèé‹-’×M9.<)/Ó"÷ËœÉtì–Ÿ¥©maZ$ª»õ…îÓSó’¥íüñMÍcCTãTd‹ºzÅ–¾øh ­‘˜œ˜~Ü9óqãlêÒ4EåªÈmŽÊÕ‘Ql¡š2Òx™MÇå@$&Ï›V¯)ÑRÍ’Ä1.5šk‰R/“ú#ô°ý?Kõ(ûÔ¨´HnïŒÉööxœO…15þV:~¯T@aÓC^•Á–_™'€.BK\Ž†crò"ÏFG­9ŽÉ©¨\ŽÉi*µ6IŒ‹‹F¤þ)9e¢Tåt$&·EO ´Dbò¢è	@Zhž@åÉâè	Tž,¡4ó#1y)¥¡…JCË(-,§4M‘˜¼‚ÒÐÂ%”†:)-¬¤4ó"1¹‹ÒÐB7¥¡…JC—RšÖHL¾ŒÒÐÂ*JC½”†ú(Ms$&¯¦4´°†ÒÐÂZJCë¢rÍ´˜/§7rC$&¯WJ‰HLÎ*úT‘#1¹?*×NSo 7
+õ€R¢ÔƒJ‰’nŒÊuÓ¤›èBºY)QÒ!¥DI·DåúiÒ­ôF!Ý¦”(év¥DIwD#²z£LÊ;÷SÿËo1Uð,ELâ£çáwÎGÆ©`¿‚¾’úÞ~üÝ‡ƒìRŸÿÃC®éCÄOå‘‡i,ã7 |“SÕ¦TªNªýêGÕ¿Ò4jnÔÜ¨ù¡–(Ð.Ò.Ò~Gû;íïŠEË‹n,º±èºbŸÐå(ê—ÌÀCúGõ_×¿ræ’¡Ñ°|n2\¯àÓ†7>\4fŒ/'L
+x»é¤é§#ÄÿâqÕÎáÎáÎáÎá_îû³âÃaøµþèOÂw?žh^ö'â¾„™³ðs¨`èÄíÅø©óðá9üàÏæp? ¾eyXˆ q›ÁM0Â‘ç ÀT=ÿNÖa!8È2Èn¢Í`Ö œšåÖ€FÃ¯ž7¤A­V­•J¯Ê¸“5çWãA¼¦ï=ÕÏUêKê&Á
+Há’r­3bi%µ5¥ŒÍj`U*)heëë’ÏÀH¾ ¥®•)¼d$_œA¯àMxï[ÎÆÔ²èüÁÅAO¤®ÒË
+WéYW¤>VÖÖlºŠŠuëMž Ã,„’ Ýô˜rO‘/wÕ¶ñ¯°Ëm~É×Ú×P¿¬)ì/·^á­®ÄÁª&Á&Ø&Ší! xBvG¾và{ëÙ	`@ÀÞÇù@v(Oz-ÈL,®BtiôÉ"rÖˆWò‚ÄKx^’°½$ò¼Š½ï§G½kâaÞë¸ñ·¹—ð¥ÓZ«FkÕ8ÍØ’û¦àâ|ãßbgÒH:é÷K·°ç+”Aæ'›uHXÚ»
+	Ã’5ÀqÐ º40vóˆ¨ÇŒÍùD[™­Ôi+X¼jS¤VðÄª²Ûé¢à­ie¨èýµ…‚tÞ¾÷o¶Õxš{[ŽkÞõè–Ü;HÚx®;œ›ø~z0å=xÓ«œ¯²ïºÎªÕËZ-î»¯éh`.Ë5K­«j7^yÈÛÜU³gýö-=ù6[ÂUC2É…$,A˜XC<Ç·	X–é†±¦ã°›)a!è÷¸vÁ¨â ŠQ•1‚5ÏS¨WtÄîPåo©æØ¬¥D¢œ6è·ïöCß½ã’ž{¾èº¿[ÜÂ›BEjÃ’ËŽonjºeeÍ%éyšu+.Ú0úÛ»îúí‰«—÷htå‘òE‡_8põ‹7.2xbe@¸€ÝÅù Ä¤§0ï}ÎšxAL¼-â•¯ 	µ‚W¨ewš9uŠ¹òÓ3ñ$ç›8Å,„¿à«8ø ”œ„¡ë@`pˆE:“$?‰^[ƒPÁY#h·;ØÐP[+HB]CyIòÑn£]ÕØHÒz›VkÓá÷t%Î›&L.âˆ¸"ŽœÈ?t“Ó­Çÿ‰¯9ªŠ]Uvâ·iÞù	yÁZ]<þíŠ
+’¨‰Œ/ä|ûøÅ“os,WBiÒ­¨ ZÓ@ˆ¢f6È„B¡rÖÁÂê¬/¬VUÝìiàØU¾väS¯?ÔÛûÐëŸ:òÚƒ«NÏÛñ™lö3;çÍÛI¯;æ1·ßù›'~sç¿}f`à™ßÞ±ÿ…Ãíí‡_Ø¿ÿ…Ã‹~¸€¼ÁùÀ ÅNpÈ ¡F†UXÓ¥A™€b‡`è½/DP¦•]
+Në6.9‰öîmšÕÓ{¾þõEÛ—øoý/_ÇÉÙ9_óÖ»×­½gxþm¡Åƒ-×z&ß"«ÈO¡šàh²HD–T²¯bR²¯³7–0„e†€Ï¨Ö !\7pœ#­Až‡nT3
+sîdôâ¤jªBJ…)ÍïKº"a„êªpS¤©ÜGÅ¬UCVh¯/È”ìÓ†364(†SðÓuPo t2ˆÆUÂÙK:×&š:"n}óóýëZ/m9Ì.µ¸ò+»»]Ëe¢KSó<û>·9^n6¯‘KÙÂþTó¶žz¶c÷1 š+–×o8Ò=q|»Ù[]úÎSµ0HH ´M¾MšÉYˆBS²!ŠÈ¹!L
+ 	¢.ƒ0› ±0j`¶XÖÆfB)$ùx[ß»˜kkŽsc¥ºNPm4Åª¶šÔÆ´äÏd[š—ÖxÍV]­¸buÍeŸ^Ð<üèÖÁO7_Q‘Óã¬]äÒÞ£—W—–—
+É`“ßœùäWöïøÛ›:Ò-À@ÇäÛd”œ?Äaq²ÍA[
+Rv‡€$<®Q#µ²*˜Åx0€®ÄƒqÛj6ê5*ð£_CíÕ<^ò–’ü ì3Gáðñ*o]œa½ŸÞÙjvNìfâ+wµ%/OÇ…"_ãíÛ´£~Ó“-¸ê‰×736_r9Û¼ë‘-îµGWÇ<å:?”Ã_¿nÓèKÝvpÞ@{¨0ž_³Ê
+Ž&+”uË*ŒsXXÍ6ÌØ¬ekÐ,Ò€-üÏçÖ´EY3çfƒñl{rÿÂ…ûŸÜ¶í©xj[ûÖvIjßÚ¾x½n#gÛo8½gïéÚÛo8½wÏéÚÇï«¾üÈªUG.¯©É_«éW¹·äN’!?`GRWâæ	ÇÚ‘áè²*íìMzTÈ²Ð`¤Aq¶4„$ãNz¾ DÊpï¥éKZŠ b©3P 8B~¯Ú±(ÆÒQX$ÖüšÐÇ«»½¶¦÷–-'#´>4Ôs$[×¼ãþ}×V#é:XÎÜt»wÁšÜI®D°ìîX»ðÚÓWoÿÊÑ-¹.ö¡e‹r¡µ/=»þÈªõ| ’%cPBí¨Í„šùü2ŒžÉ„|^jG‘2eihHX¨GTb^•Úsg·ZÔÿÕ¨ŸÐXç~ŒÕ_°«¿«Ö~Eí°|ƒ?6èrŸ-²aÁ”‹åÐ¡ÇÝSî9ƒòQ”;In'c`wÒià@L1ˆh¤vS€LÔç#feåI–<'yo“gæ^µÛuÃã¹‘{NþMµ‘ãê3|‰psîu«o$÷Ø÷ÛÂ6{ÄÆl0ÚhÛÙÛp€;0'ô#e:EÈ„Êá=>¬R¬¸8êµZ½Ñââ˜dåŠŠcô.VìŠù¬V_ŒjLYîïØç”AkržU*n%]“º4Ï2 ÌJ`}¾ŒÝÔ{
+˜q:œeÎ²RU A$Ak P+Xy‰ziåRÛÊšžáy•W`S_];Æ‡Ë\;÷WWVx‹ù'µþšÖr&ÊùÞÝžrzpAî7Nþ½¾åŠ§Æ±û'·¾ž{úß¯gy:öÃ l;çƒRêÙõH¨c:ód‡ÔU±ù™È/RƒW[SðëÈó*»Ý¡L>e·[ö–×9°ÌtÝ—{Òž+“"®|Ì].ä~j¯
+=uŠy³8€oóL¼éëtÕßò¸ð©dâqú1>Â ìFÎ*p%€HVÎWk™ŠY¼ìÆSŸ=Eþ{ç»Û9ýÛ†É_³õœD’¢ŸÖ: Ò„ØHÆìLœ5¢øœ„¢C8C…¨Ý«¯¯E­"(›rö'¥tù¬Z§ñ×ª2ÇÝ9³3‘\Þ8D[ñÞHsX&žY˜ö¦Df…ÉõîHC{X(ßMõ`íäÛän7HPk’ZN‰„ËIvÈ%½4\f+PÛ¡X¡M<w²8ÿhàÉ®™ù®/©÷—Ç"åõþzO¨‚7GÐ@TÓû“‚Âš~‡WaÞNL›ÅíÙ#«c¬³}íŽ–ì½ÛšRW?±eÃ>Ñž¸ú7c¯†8=¹n>îkÛœIm[’±Ï©íûÜ¦ØÒº’¶ƒòö£3©»ûì}H^Ü«+[SfÞý›Su]¿º2ÒuõŠU#ÙZ p€\GÆÀ
+^ˆCc²¾¨°àgïŒé©MÙÄ£å>›×&:íV³¨2E,çÇÿ^jv>8]’Žã¶57ôÍ‘Ž¦]çY–»áñïW­h(µÕt6ÿàùÈ’:5Þ‘ø+_piµØ–¬3Xöf©?ÀçsÏ;¢­_SØ1ìŒÌ/w×„œT¯`ž"cÀ)q%]³ÔÓyV€NX!‚6ªŒÌS¹«e2vxü2xr2»šŒ½×?°ð¾¯0•W O?áqlŸ Žâ]A±¥©º¢Ts»FŒÔ•àódlü™\¿«;soXÊð»èj»ê«¨=yô®þÒ ó@pMNrCdP•ŒUZèjÒ-Îa¨ÑUóËêÙL}­ß+”‡Ê½‚Oë¤~m­P+ÔÖäÉ[‹â
+òÆ@ò\õ@(ëì«B­¿ý‰ÌbÿÓú°sä5G¥72Ïqö@epÅ%]Otæ[ïj*¯>ë˜õUÚ_q†õÌÑ‹ŸÏ­^ˆ6Wî˜×éë+rÛJ=X½4·Où¹ïyJñ®p^—pŸ[±ë±É·‰žœ…pIr zd9†¤@Ås¼Š†%,C†€£[VvÐ”˜éÜb›?¯±!THÞÒ»Õ§6E,çüñ”ZúâL0¡<ŽÜëkgÄ#T.éÆw®>²®ÒÎÔ\¾}Á–‘e•ëºÅƒÅlîž_ßÓ\¶ÿšáá†žye®úKê›:’^o*";ê’‘Åk«=æU›<W¯ÎìXVaö7“Biy©+¾À¿xÕ>{°^ôÔí·]cú½=69I¾MÆ þ¤ÏÅ3ç\9KÅ¢@v›Õ,p¦ˆCQ1UCC¢•$çöm<¯2O7­Çd–¨-¬Hv…®-­[eBÔf5ZHh½V$cÛ-Q»E40M«÷Ì;ö´©d<ÎÜiŽØ-ez¦iõnúÈóûãõ““ä2êwÔÈp˜ä˜5l!âÈo(¡<¤ÚQ2ª	æ	C¬xäŸURl^ñÿ9PUk~¼¢k½,wê­äkI^gêÂ¹me¥X¹4·„ücnµW¤Z¢›ü¹W‰6–uÈÎ^Åé°+9dYc~Yp=î¤{æºBòQ“éKê Àv_@xK~7Ç3WRÓJÌ	r¯œËiÃó–¬\é¬ò´4ÕEÊ4dl<N–œÎ½õµ+S÷NGêÊçÑtÚOöòðC0Yî9Ó}NFŽÄE7Ýt×¢ýÜ¾›¹UgÓ¨m:¬0Hæ[à¹Ü—Ô.Á*«sŸãUÜj–ôX‰ÏÚªœÅUV|Ça0‡]ÏÄ¨Ñl62=¥‹J&®!?09r< Ü@N“1(¢ó8•gà9†ã”Ë€"(RÒ*k^.…t9-çjeÿž
+¿k$c¹kð0•# Š~¨”üXœÝ¦
+T‚ pæéÉ#rn‘¬Ès¹bƒ‘þõá”V\I•¬œò8JL£Ä¯b¾½Væ­Üërîµ¼	_N3Y™œÌžæ6C1Hƒ«’Ú0òªRDž)¤#ËµÈq†´Uª©=K~WL;³Ñ~&ãN–_Œ€VW@5ÈT„Ä2O	C±SœBY)QL 	q¢l ´Ú	Á@¸º8ÌØ®g¯kk»îÙ]]ñì¡LæÐ³Wäþë£÷áò+W†‰=¼òÊåxß£ÜæÜ¾ã†gw?w}Ÿ{Ó\ÇÏ?{}Ÿ¿þó/iYæ.‘½©«ë¦l‚›ðª´/ý~NoÌÉl#„’~fZ÷¸.à8½Rd{€e6#H…¬’EÉ'M;®eü¢üÅÇöñÿKý¡¼o„ößëP3ÆûFfv¼¯‡ŒÃa"fòñ| PO›´ÛB-i–üãgWËuïñ³¢©öÐ0¦s?\´²LïDº†>	Àu+ÚYšt³3›qî\¬À­òï“2öÓÿÞOqJ–ÇáÚœÌ½AÆÀ±d¸ÐG}¤ª‹¦Œóe¾x^àó‚“Ú1³ñ)q\+c/ýïs%öïÎ›ÑÏ”Tˆ™?¯ÈÜeÐœL hç€_£fUD‰C8{
+6Àb1,e–R»Õh6šÀòji^i:,ô*ÏP}±ÿðJ)¶êPWî.¶Qž(ûFå¢¸Ã[\GÆr×W¯ÜÚ”ÚÕSÕXŽÉ=éŠ/øæÇÜ4¶½€S8tCe2
+Àc!PU¸#{ò¡eÍè6ºÌ¦Tç15#¢ÃùÿkËm«U—¬Î}âñ7tÖ»µ]-³™™ÅG'ßæ®%gÁqøL>ÍE÷Û„Ò*v«9†î¹éÂcºé†ÆÆdÜrygoÒ?E˜Ìrx/q²âbtÀ²úqÁô%m%n€@¹;^¸k¨¼ÆÍÑƒÔáyIl:«Iß½nð‘Ý­ö<²aý½;ªÎÊdÁÂl²¬,™]X¸’±ÜšÁG®˜?•ÁhÝó¹Í¹.26þ…e0 $©øÛÍIšÙéó Š+;£ióê•¢ÞBn˜ò¥""IØÈ›ŸZ/ZiôG_‘äãí®òb«öe­Õås\ÆÐ¼%x‚—íÇŽ‰‰]ÙcÔ/‰Zð3jÁiÌ½n°Õ¸'aÕÔ´uEj/©Î½~I/v‰Õóá~¶Ÿã6ƒÒyûj¤&“fUsÝ9	"àVaàåu7¥hïK6£^ÅÝMµ2õµ5ös;¢†ÚZ*á/¼ÆÍKpñ–TzË’ Å²Ùèk`_0‡’qÑZµ"áñ$VTYÅx2d¦¹ôÜ;¸~%àHZˆ¦rzÌ¸‹ËS$1ãøGÔ×Ñ(JònJ#®ÒX©±¸2-Õ4¥e.¾¨vÁ~{¨Ôl÷×z"—¯]å/Ñ™tmy¼QÌLNÂ]¹wðfr+HÚ3t…F@9žîjM”ù”ò9NèÆ©ÄågÝ˜œ„ã“¿œnå8 H´þ»Y¥)ÇCI²˜¶´Äyr?[™œ„›&‰á+õo‚|ÿ®w³J†d½Ÿ)‰ Â—à þ¹LÀ?cb0±Ô[v»JÅ«ìºU}é­&‡ÆpÎhÐßmP;šð×¼Ê]tŒÛõzÛ¸#Xä„¯ÁAF=³´‘` H4$Á` !‘`Ôù†z½þÚSäÈ¥½ë,Ò9òMNÂ$ýäz…ÿ18>L•Ó¼n
+·ÐßnxÎgSAGú$W(ßP(Ó
+ez6% <ïðÇ™«P= *†åTþ+é/´	&FPB‰§¹×ß™«)¿£ûŸÜ „ú†Æß¸œ)„!mÊ_û˜"œÍ[OÆÇÙöÑŸ‹€OçÞdtÜÀü3‚ŠÊÁjVÄXpÿT¶<ƒ•[M&ãŠÅx<6.^a4™·0ë¿›»Föx5UÃ¯¾zvß¾×üÊp¥Öë‘s× Â¦Ü›øCîpÿŒEC[®c‚@CC"Q2‚q¦!Ñ`ÆÖ-ƒjÂëÔçšWëx¢¦ü–v³Ž«ÚõÊ_ß·ïì«¯W±zÁn”óÑõèpôïÞ«“ñ(")BéZ!³k¥{èü˜É ”û¬“ª°Š;—ÔUÑ8Ö[c·Ù¼õ4”m%SVRÅóÁ`+aøî[‡æE–dësO–Kø°[Ì àÝuÝÍ¢ÔÒUUÙÙÕªƒÒ*Ý’Ç¹jj—Ü½#‘{¸HWæÚØ$Mø¹ú›šš.k*ñÔ¶‡}6Î°æØåUtË&ß&OqÕ‚…ÉÖVd9-–æÚ	µ›çR|~<çÕuÑH¸Â[f …)ÕŒ1ÍÚ,Úù\»2®ú÷ŽÏÙ=2˜(kîª=xmfßý½›nÛ”²/öÔëtRËÚ¶Ô†”×µøºÁ®Ý‹Eï¼•UU—´FŠÔA©W¿xø8W]Õû‰e6,­5ùÜ¿æöMµk?±´L§-vµ/ŒÅõ†ëú”@©¥§¦±»Ñ={ì4)'¸˜ÀFãzõ) =Š§YºBmµzÉ¤ämJh#	ÊaÖ’ºzIækó½wL¼lu±³ó³wð¹zü&¾ºÞhË=Ž½6¡‡¬Ì}¯ªiâ:@X1ù6¹‰óA’Éùr0„s Ã’Žå;AŽ>åœ_—ž:ˆµ1KH
+„$ŸÊAz’AffÍÏÛžSI«‚/¹<VŸÛÓTÓ¼o¨¾ýà74­]^Zkv›cÉËZR[—†¤¶¡¶þCCÌ û#)ž{²H;ëí—nùÂþ¤#PSÒî,‘J¢W,š¿aQ \d6SÝ '¸ Á›,Õ°JD«üQÿJº€=ÉB1Ý~$¼B]BÅ+2jmÞIÈkÎ˜¦¯;òÎÄòCäª`øV½~	v¿»úµmkÈ)®|Ú3k<jºÎbˆD÷>ëŒA¿d³
+¬fª9—â%ÖO¾M^Ì·´ž¶4bªíåh¶Îù´ÁD},	ûD«ÓLZ•oY ?ç$Ú²D[>ö/@5Éúh’À‹Ô&¯›|›ÜEÏ›µgÖÑÚ7êÆ¢áœ¨NH*o¿™{”ytòP!Ó_ðcÅ…L?w^¦ŸyÔ\Vaw„J¡4ä°W”™ÿuêÆ*5›KC““ÓßYø´gÔô;úë-åI¯õ}¿·ðret”SßIPÏsÐÚ< ý^BÿA¾—°ÛiNÊ.ÚËŠhC«O÷ýSgÿ´Ý›•vé©Æû~PûÔYºO{f1­G³žïs¦^ˆ¦Î»iw(ýÑßSy¿“oD—ÓlB#¼f¾„¶1uníÓžé¡-Ð?æ<š,ò"Kª¸çü:a°¦:ÒmöK¥%Å«¥Hƒa&¬ÍkôÔi±O{¦rX@Ïcˆœû;7–xQiqê×§=ÓA[œ@ÏsÈyn(È`$¬U––Ø,&ƒV& qE¦Úç:òíƒOi_Âšs/#Á‚û¹—áÞçòÝåS_µç÷J³Öên-ªÕÖ´Ná è|ÜÉê©ZZTkPjÕš©ú©Ó—)ã=]K'[êÞ; ½kZB¿˜!¡a€÷9!¶ÛKm!{H§E+cå)LÝRí¼EÑÎÝ ô×S¢"õèÿ¹§¸®bDoYqÐD':C~ŸÚ£ŒeêtÕ§=ã \Œä×–Ý„<gõå×ÖÔY¨O{¦ˆÖ: dIøœŠJ$ß“’ûå6+#>¦ì èož1X½`ËI·Š9÷9Gƒ,ðÀòkTJ"+Ï…º"vS‰p,·ušjöû¾dq¸1ÙÚØP¯È„3Â Ãn³˜µîÌúu(Õ	¹¶l¦€5Ðoü ð» ìÃ ž"aWÃmlÒù¥°<Í8µhïüé÷Jyà–Áâéº>jþ8 ?€žY÷”èý?®÷.tü±}þ%Ûxn<l]O> Wƒ<EÎ>>*À€í5ÿÀ¡læ=ÛKó–³ýÜÉ69ÿùlšF¿Êz<Î|ƒžÐ°W‡»\dÄØn8FNÂõ¬t
+[à8Û~NOÙ0!ÅÊ¯Ò›ƒ{)Ü¨´÷"´sß‡Or9¸V©×‡ÉKJþ%?ÎoÁQòò¹ß¸#;áþñ‡“p3Sw1åpœáhæäâÀœ„/1'ákl1Œ±ÅðÆÅèT­ð4ŸQo|šÙ›>¨ÌþüÚÉÏa‚&òCX1ók€QÖ kY¬g ±X÷Ñqúñ v~ó£æaæ`æ`æ`æ`æ`æ`æ`æàã3Ï<þÚ€žÑ|Ô<ü%Ã9Ÿšƒfž	~Øð§œAÎÁ‡çŸû~èýÀsæÔVá,úãv&=Ì<ÓÿPúû370ú=Åû¾ÿ˜~k1sð×ô;–š‡9˜ƒ9øx ·5ÿ½í¿Ú“ƒ#
+endstream
+endobj
+
+149 0 obj
+<</Type/FontDescriptor/FontName/AAAAAA+Carlito-Regular/Flags 4/Ascent 952.14846/Descent -268.5547/StemV 45.898439/CapHeight -641.60159/ItalicAngle 0/FontBBox[-489.2578 -258.30079 1147.9492 1014.64846]/FontFile2 148 0 R>>
+endobj
+
+150 0 obj
+<</Type/Font/Subtype/CIDFontType2/FontDescriptor 149 0 R/BaseFont/AAAAAA+Carlito-Regular/CIDToGIDMap/Identity/CIDSystemInfo<</Registry(Adobe)/Ordering(Identity)/Supplement 0>>/W[0[506.83595 0 226.07422]7[533.2031]24[854.98049]243[644.04299 0 0 0 542.96878]252[621.58206 527.34378]271[532.71487 0 479.0039 345.70314 0 558.10549 688.96487 422.85157 540.52737 463.8672 510.2539 0 676.26956 534.66799 0 0 520.5078 387.20704 0 624.02346 541.5039 0 468.75 728.5156 749.02346 0 666.0156 469.72657 0 0 721.6797 474.1211]311[249.51172 267.57814 267.57814 252.4414]324 325 512.20706 332[905.27346 498.04689 0 0 303.22267 303.22267]400 404 506.83595 1600[578.6133]1647[543.9453]1719[623.0469]1824[662.1094]1855[516.60159]1963[479.0039]1995[422.85157]2014 2016 497.5586 2148[527.34378]2176[525.3906]2270[433.10548]2278[452.63673]2505[540.52737]2782[226.07422]]/DW 0>>
+endobj
+
+151 0 obj
+<</Filter/FlateDecode/Length 488>>
+stream
+xœ]“ËŽ¤0E÷|E–Ý‹q/	!ñ($óÐÐý¤j¦¢¨Eýý(¾éi ÇNìk;lú¶·Ë!ÂŸû:æ—ÅÎ»¹¯}2âl®‹H‰y™OüŸnã„MßÏûan½½¬AQþ2×å~ìOñRÍëÙ¼á}6ûb¯âå£^ƒpxlÛs3ö2(K1›K6ßÆíûx3"ä°·~6öXŽçÛG3üóxnF(fB6Ó:›û6NfíÕ…”R–¢èº®+cçÿÎ£açËô{ÜÙ]•¢RÉ’)eÒe –©‹iÒ TPj™ßB²cŠˆ‰4HƒüÇ‘’LZž
+¯ë„)Bžª!Ï¨å 
+TÁóÄ¤ùuYÁSÇLµ'Wƒ’¨4× cÎ,ÑÈŒX¥$AÖÄy&µW‚UJ}Äï¥<¡nZÕ¨Ô€4ë’¶'œÅL'ÜóY–xÍøÎ,ó*ñ-™Ó—+Ÿ79ârG<e%y0üäŸóð9?DäÜˆ ~„^P#JÐŒ‘zS#"BƒÂÂu
+cc#š Z}UèZÌSLheÆÆÆuÓÅU¡7ùnC¿Öjzì»±¯1¯’[¢Åš¯MßÖÍE¹ï/Útÿ
+endstream
+endobj
+
+152 0 obj
+<</Length1 30016/Filter/FlateDecode/Length 8885>>
+stream
+xœí|	tGµè­ª^f‘4jÍ&Íhé™Ö,šéÖ‘dYÏŒ$Ëò"E¶£±ãXãU^$y_ÉKòDÉ7	d!›C /< eb“$^€>N¼ÿð¶ÏÏÃY ‹ÕóOõŒdyKLø~Žîµ\ÕÝ·«nÝºuï­º-€¸.é¯®½jô«« Ð³ 0¸v8½mßäÀV ü/ ðÛµ{v‰ÞßàA t+ 4mØ¶qø§ÇÃ· °• †ÝÓ;·@! ü t·îßðÛuÏ x® ¨Ü<´>½Îè4ö  hZŸÎû/£ Õ@åÐð®}%,7t?Ü·utmúðòCL÷XŸNïÛ–w$o) ¼ âHzx}Ygó r; :¼mtç®Ì}ðM d¡Ï·íX¿íž}-M Ø ×”É€	€á%8…pxÀÐ«` ^6ìÐ s7më€ ø#“?0|êÉ?ŸÐ÷Ñ;3Áð’v9>upÙ§W›Zß §N{òíý=´ü¹t×öw&' ïÓùø‚=âà›ô‡ °÷“	 õ)Ú7Ûžy•½ŸœÊœRÖx!L-þ° ìÝl *Ï–äø(m›XŒ1C0€Ïâv×þÞ… ‚Èôq z†?‚½" è32Aû ç	xö²q„§þU:X+*HJ*DÚ¦Ø;DQñnÇ–(Ø“VPÇZi‚¥äQ#âGó8.pÔÂqÔQÆ¯ï¸,y4OÇÆ9”¯D7ö(±Æ9’÷Ò«' —(™J¥RO Ìõ
+óßÇYHf™¥C¡³c¢IØüHãPF+« Z˜"ÆÂØSÉÔ2I¦›YÈ,aú2Â?ƒÂÁHL„©g:™f1¥Èüù‘2xÕéŸ~éŒ”N¿túgäcçÎ3nðBçô?Ã›<Ç}™á4ßÎíƒIÈðŸC&$ ÿ²"²ëŸCÅ¨9Q©nªÐ]Ã‰º_#7’y‘ xXAGÈèàa8œ«£ÜJ¥u:Ø—«Ã‚\b¨ÍÕYp@q®ÎA1 $ ;`+l‚]0
+!ˆÃ(l…u°ÖÃØ	›`F@„CD þœ7Äé7ÎPÌ]°za!Ì¹hûSåÙÏ0
+Û`?ì€M°†`ˆP¨:a)ÁzÏã vÀ(l†õ°V{cì†]0£ÚèüÒ–vÁ6Ø	-PÕ°Q{wvÃÃZ…aíî(ŒÂFØ
+ëaƒ6î]°ªaíYýU( +âà†‚dq¨|£Wa¼+¦cå€Kr9ÇD¥·wÀ¥ÄRNQi¢µ¦TJTŒéuŠŸ^;D%B+JñÞqƒ86–CïÀ STDúÌ@k´Ö8èL¥RN‚©”¤@ïÀúT*¤`YìÆ“^'*l¢w@a¥¸ÂIq§Ë•RÐ`H!²ä’\âºqvM\¤OŽ¸D…Kˆcâ˜Áñëëìu¦/KH)—¨Äú:)÷¹®B
+#+|"x0$ã!…•^ŠK¢R<­à5´VAƒ
+)œ,R®pÇÚ'X#Ò”Ø`Š’&5®ø,¥qã;Æ¤4•¢6hpRÁ(¢S‰MU!)Ì¾¬“ÇY¶CAédHÑË
+EEŸX@	EE/ÅSŠ^]6 *)ž
+)YT
+5Å'X;&¥cbP£—BŠQîY:0Î£dªRÉ_/í)yrOß@Oö¦Ó•ªTÌÚý|yòËÆóò
+JÇC0¥@BÁžø¸žþgÀž¸‚l’¨OïÀ8‚Ä Âxâcc"íVpI
+JOÕÙçôj"õWJÑ'ºC¢kPÁgKî"ò0KI%h;ŠÒ&§@¶cé (yR\TPúX~>#ÄãcƒãùlP:Ý©b’Ç¡ R
+åqDKAÇ´,’Ç	-Íò8CK‹<ÎÒÒ*s´´Éã<-íò¸Ž–Åò¸ž–%²¢^bßyJ‚!Å)#Z–Êã˜–eò8¡e¹<ÎÐ²Bgi)Êã-]ò8OK·<®£¥$ëiY)‹­š~xdqPÉ’‚Yç3¨T\!Å++ž â	„Ÿ,Š]âE„*¥›$ê¸Þ•ÂéJ…ÿ´¤‘Mñdhƒ«š)ˆ³d±Aã3(ƒB.Ð¸ÁvJïƒíqÍ¡$Û¤¦ñ ²BŠ,‹­b×EøT ‘n
+)!9lo)á÷"UPbmSH©–Ç1Ø<bXì¢ë[Ážî±±.©KJ‹kœÔ²Hñ£a„¬–@H‰È
+ØÆ£0Dá:‚ëÇÂ’(¶Ž5…”š3Åp¶…¡Fª#(*ƒtÉÆú¾„E":¿„½Ä‘ŠS«¢Kˆc’F-u*LâÜÕ0HGÖ^âÄà:I!‰ôºÞ'ÒN…$©Á8÷´$Š
+ã•:ÓMNIÑ%:ìQt	­—AñBHš‰R˜Ä •=ëI+ìy­*Œ—ŽÈ£1á\×;àrJ®Ô™¾R!¥–Ê@E…õæd µ6…”:í¶¢“â¢(vJ]´3:[õšÈè r…¥a±Ur9)Ç¹›"åeZä…õtOÇYÙYºÚæ¦E¢ºÛë>15/ƒÔ¡;¾©yl”%1LEÖyÙ€Øš
+{‘%R¢Ó·{gÞn:›ú‚4Í²	^°ÑY©	Ž‰b+Õ”±¦Ð(L"¬xƒ!eÎ´zM‰–j–$¶Ša©)×\«L½Lü}èa×ÿ+Õ£ìS£Ò*59]3&Û•Êñ8—
+cjümtü.)'€Ü8¦‡Ü.+`Í®Ì£@¡9¬È»Èýyò8 ‹Y	BJ\Vª!%A¥Ö!‰a±sLJOÉ))S]TÁÒ!h†”Nù( Zé’"íÎ|ù(ÒîtSš¹Á²€ÒÐJ¥¡•…”†VQšæ`HYLihe	¥¡•^JC+}”fN0¤\Fih¥ŸÒÐÊRJC+Ë(M[0¤,§4´r9¥¡•JC+)JÓ)+(­¬¤4´r¥¡•U²R;-æ+é…Ò)«µZ4R5}ª*MÁ’–•ºiê5ôB£^«Õ(õ:­FI×ËJý4éz¡‘nÔj”tH«QÒM²Ò0Mº™^h¤[´%ÝªÕ(é°TtëRÙ»úPv7ñàœDkÎÁ›ÏÃ—(b¿†ëÞÿœE²éø‡™¤†Ïÿ¥Èò2\Á®`_d_äÜ¦ÞÄ½È½È×¼~…ÿŠÎ¡áVÝÏõ»ôß0p†~C¿áŸ/jøºÑb´¯7>n|ÜøÛ<S^g^gÞíyÿ“bþÎüoQ,(<Û†.‚½ þkÁfñRÐdÅYœÅYœÅYœÅYœESì<ù»âØ?4~î}à·ÿ*üÍ‡›ÿJ<pIøLá3Bb5Üó>ñû"üÍ,þÿEYœÅKÀ `À@2ì 
+s n<Š÷(ŽÞX=Œ0AC€Œ˜ôx%0Àêv%èõ\p\At:¾x>ŸO:cµç¾Æ8}ê¼×Ï¼”Šå··	‚Åï•¥nCqÐÜØXW[Ž­–†ç%Ÿ·i¨÷Jî,¹}æú6œ{ˆ%w#—àŠº×ËM‡Ó#ýŽªHÐÍÚ¾PÄY}5Á²ª€;är˜*ç[=µå¥µ«ÕS[Z^ë±ªOÿuºjYxúqfY¨Õ“\ÝÒ°°¹Jr[WWÖ$_µ«Â›gÊ+Ÿ\0õZY-k˜Á·Ç:˜? ½ L3³ömÏÜXK"ŠÃ#‚²Xú /£~!”’@•OrYDK…Ý
+f(ré
+ƒu‚+7,žÑG„ºÚ6ÜPÆ’¯®¶‘Š@Ú‹þíšã;Ëæ Ô¶÷‹Û=Ñ¾´Æb¯ëoýùçG÷mû©½âP_xù‚¹Ö¶ß,»uÓ<O½YlìòVÅÃ%Ç–­ÙÐ™WÛ!HÆæ™ƒ	B,Ža€!0Ä!``7 Ãà~ÀØ’ –Eý4™ƒ’|ž2g±M0ñ,„Pˆ7Q­ÝÎqt6´Ù±Ùùì%3«¥ÓDÉ=VÓ¦ù?¾ã†ÿ¸«ïò#ÿyÝGOtèíV«¯yy¢{ßòêúÔ¾Žªxsm‰ÁŠâ…Û×o^ì­Ûïxëñu«4‰^qîîÇ¶v÷\½½Ò©3ÒoÝ¶0÷²0‚+0(Å"BòôK²|H
+
+9kÐå¦‘¹W}sò×ê›H‡H‡Û'Ÿf#“Ïá( ¸€ÛÉFÀ¾XeI&tI 1ˆN&ÉÎ£ËÖ(XKÙìQÔFêêI¨oŒ"N’Ü>d³YI ÊjG¤Ó]RP* »u‚Å!|û7„¨«*Z=s+Ô†ùíw„« C÷áh{RJTà&Ço¿@Úí®IGKþ½{^éé§ÙÖš&#€!’y•maÛÁ>(95õ„,	 DS9+$ý~%c¢ÜJiÈ­¶þì‰a[®xì•Ûn{å³«V}––]¡¾^Ÿ¾y`à–t}}ú–›Óõøî¿u|Ã†ão}ü¶·ŽmÜxüÍÛ6?º§½}Ï£›·<¶»­m÷côë· L>°C æÂ"„.yFc./ÚŒ Ø­‚	
+ ß%pBÑ	™ZÑÓšŽ¨o¡Ï]û•-s~åª‡Ú·mÇž‡Ð÷Õ:6Û~ßª5ŸÞ5ï\=²q?`èÎœ"7‘×¡
+à–XˆBÏ àH¼Gq÷ÄüÀL<xó+¶XÖžÐ#Žƒ~¤ÃoÎ˜|qRÕ(ím<Å(™Š9‚Õá@C°¡ÒM×…¹È ƒ*Te0]n¯ÏW@¦„¶b^Ÿ/gâOmc´¡€X-6b­ômÞÎžeõ±Í‹M7L<ÚÛÓÔÝ)wxŒáå/ì¿|l°V$×Ö¬=´Ø•°ŠqW­[’ëãÑ‘Ô¦ap…£Âá4÷ö.nÞxxÙäÇŽÔÔ}Š)ñÕ—·ÖÒ•Íœ"Ir
+°)f Ä#ãxbêˆU ‚€QëMð@(7fÀ˜é†±2Iç%3ÉÔ—ý^É+¹9kÍ46ªluµvû‰PSß2Ú,f±*¨_T[²yUM‹ße/+\à_±:]½ôŽíñ–íŒi'ºÁæ´É—íé¾÷‘RW©ýÊH»×ÔqÝ×å¦ÅÝTÛ3§Èsäx¡£D¹ú€ Êòp€‡VêµÍ<8gŒ—DI‡+öû¾juy©Í"˜Œzð"¯žÄœ:»ÊÉù£¶»9ÞUÆØyå‘1.ß.L~óÇWD£}s#öÒ¢îªu[Fê6½®'~PÙ•)DÙkSsw>ºµÌcÓÏßœt9+œT žÂäß9´þK×/>¶}cpq«D¥Ð–9Å˜È)0C,Îß®™F‹rÆÂŠ’Î?Ñ4»ÈjAà,±TX+Œz0#37c`¹¡˜³«ÕÍY-6ì~üšÎÎk9vmgçµÇFvŽŒìÜ=:JNu]ÿäî½O]?þõOíÝýäõ]§¿ùàý÷?H(¿Õ§˜<ò:”@ îŒ™8Ä@yf™b„Y’›¿21ô#`¢ÞHóKÖ‡HÒ™Y.HT<Ms}@‰´QÚÏ§I¥bf§À-:Î ”@‰ßçÒÍUU{9zx}‚ÙÍñ‚Í6å¦ÞWìb­åñE©ú%×6´ŽÜ;Ø·-ô£®5Aoª®¦¯¥ÂIªO±’Í~¹«ÉoK^ûÔþÑ§n^RPw0ÃÍêü°Ç×{pÙÒÝÝ.ú·úù™ 8cÅ,„â!d¢VT€¤ìv“"m…IfD¹3Û4?Dƒ§:ôC£$}}\ýØÏ**tuº"ã½¼×þ=õ5‡ÝJ>QZ¤ZÎÒ¨ýÎâ ³`Q¿Í6±°C´ÅæèÏ³}T÷óƒp`œŸ­£~ê”,.(®(®(/;ØIƒ%ˆ„:ÁÂI’à²jE]Sµs˜ãx—Àü·ãáÊN?ö9d“Þ
+;ûgƒ;ÔTžg#ïÜ­v¹ªPË]U˜´?r
+%ôÜ“ê'l"G Aiæ5òÛs`~¬£±<A„)B€I8–a9fÁá!`€ lÆ÷Ï[èêò•R¥Ë+ùd=ˆ,_N¦´ÚÍZfÍ…±ÄOy¤lø™³Ûä¦ž¾ªŽgÛÞm¿j×:ß}…PÜ0?\7"6÷Ö|Ý³yÓÚtS{ØìµÄ»¾»ýgvÌ%¿¸òîˆmNgxÅ‘Ý‰’ð<ÿU¦"OÈ³fK°#R‚~xùeó//u—z?_PwÅ5€` srðÆ¤|Dh$@0•,¢•Açã¤ xü‘ÜºÚ)à8Þf³#ª¨Äë¥“!¸ÐÈ†ŠjóÏÌu•êO¬-R´GBÂ¥Û	K÷#4"ú	=\î›|E
+vÌü¯}Ùëœ|’~lÀšy¹[Ó’…=ŠW³,1},b˜¼lì‘»œ1çÌ'Ôq!Ùe‹“©X UÉ+œ9p˜ÚHoCC]m)23w«oª?Êµ/Y=ÜÚÑšt¶´4+86òöÌÆ7Õ;'T”Ø²,¸í´é)w4ÿc¤ÎŽótÈ|B}sòuõM¦”ÙøÊ¼žyf#àw¬Â„¦–•3 éB¬$iö½…¬%è¡AmôÌÒËÉ}jÈSèñxLÕþg··à9›+ßî7È®ÿP­Îöù}áŽ9ÉïðV¿¸†|Ft¨µU½Þ¥èûVÏ;7Ï]Jì( {;;%PI¿Éâ9àWêGÂ¢ú]›8)‹«P,Å…†â Êj5o•Â$€Ô!K9¶„>¡µNÜ±té'¼uàÄË–ÝyâÀ[“?•—Œ$#KdÒ'/ÇG—ÈÌ÷˜ËoýúÖá¯ßz9sä­ýÖåÌý“‹:ö¥0¾7¤ö%“{W4àÉ´NmÊâÌ)†gd¸!f`(^†p,kÔKi€ˆ75Úši¦VxÚ5õ(¥ïJSLÝ—#÷èÆ…Y9óa*+’Üt«å–%\ ú}¼D„ŸÞ_æYQccÔc·q<Ê­uÁbÃ#ý{y™êÏŒ^y×ææŽ(›7)ÿÔÕpàÙÛÑë
+¨_Ú¸õÇ›˜›¸¦ÁC½ó¯è¼úèð¶Ç¯NvÝÿÎãw!ö[ûŽC|Út÷w|RýÏO>@;ä ò˜fÕ]†¦Xƒ1·cäÎÞ1šS!}>JÚía¹ÒmwÙEG±Í"ò…Aóô^1g¹\fë”ÅòMo¥kÐÇoY)îæÚþ9®y[/T¯<¥t/+¨œ[­Üãn©²V¶Ê÷	Ol ^ìl¯3¼M#‹F»ÜèÑw:ZKB.óýf©¦Ü-tFmêqæãdâ|/aºd/á:ÏK3¼Dá]ù…âLö¹+”*Z«ýåúçõN)XŒV“‰Ó?Q;%?Z N:e4‰,­ÃÇ{üé}Orgú7°?%0"±P³@—1ðˆnjWê	¦NTÇa†Ég’ÍQŸ‹ZO—@OÍVW'Ô	Óf”dÍ¨ùŒ•ÉÍñ¤€H’¹±1êõú5è—…oýŸj¼aÓ-B³ôì	{Ä]=Çþüx¼Ó¶Û•æýižÔX¸ËXê©uá„}Nµ;b?ñ¬Ô,à+ÊÐê–²
+d«¨T?î‹˜šeuC•Œò%·šB¸+Õ7l.«Ý#7›
+">4"UPkW–9EDr
+šá¦Xýe¬|Ä°„ÈTÐžc9žÌ“!`Á,³è–´€vÆ‚ûKèµQˆ6ÔFä =Ë °[W8ãèó6Û§:íS½’Ô0Ó¥z}Ñæ‡÷\qëÚzÁ3W^’NŒî	¤×¦«º‹ÊìUuË–­X¿mÛŠÕý}µ5RaQIÙí{Òõ¥s›k…Š=©îí‹«LÞöÈ•öRWé¢–¦Ø?Ï­‹Ì±[òmTN3ò™ H1±„ÃtCŸ‚5»	 ¨ª¶(h×Ô’oŒ¶‘h#r›zŽ/ <G6ª,cµ#WÝ<×âµÕe÷j×XœºFdbòö¨3ìÆÕ®Œìø˜ÝwºWÛK«EÑîX« Ñý2ù™ÈzwÂ,Š±x%£±7uÎ@Ý»¶º˜Ff?X“ž}Á^ã®žSü‚’X`;`j’«jÜ[UHŽÌT®P¨r‘	ªx€@Ÿy•<§­ë…=JåY~ÝtQ¿nº¿.	ÒÙ~=JžSCs-[UÝ\-ÖWûÊôdât©oiµ˜‹î3Ï>†ø/‚ë ØòðÐó‡@Î;9#'{T¨ÒÎcÎÂS2ôDÆ{æHÆf7ãO¥ùy¥ÂïÍuŽ¼¬×©ÿnôÚÅ£ú‚ÎðòuEÀåIIJ–£[ÜÖÓå¸Ès¥ò¿,ÅÅlõ§½“¯_ØEu øýmD2F:“S§P‹	1M `£vÅ[4¹¸´‰s	dBUïRU´‰Ê U“	õ´‹jî> r‚L ¯nÑx†Ag·É/Tm§Z$'TõaU§÷ôOÈ 0 ‹ÖŠ#f§²‚¾)£ÅŽZTdvYéë.1¨o«êÛdâ«§B¼ÔgµªÇÙ »J@„ ,é}Þò2MŸsˆeÙ=$mßJ›pÒ+žy“’iþA Š’@÷W4XÉJ$­’‹Vd±ÙŽ›ŽU‚;¾vCOÏ_ÛñÊö'oìé¹ñÉíêäá«®:Œ_ót¬ik[Óáa÷¨ûùE×Ý~üºÅ¼úoh.¿èº/o=~hn8}ð¶Gòðùß6G7¹«éßAå¼K=Îl"P þ˜Oë{°l¾Ve–ÃLRr§‰f:uuÓ.l—ŠªŸ÷‰œ>E=•}ÖK‚V ²ƒL€@[7!‚1B„ž¶Ò]º‚Æð¦ÜÑX‘ÅRDcK—$pœ×Û@Û·Ù£BÙ¡~ä…»–©®û.WÑÕ\ûÍ;ÑõdK·›)BGé(v°kZXs2Ÿ=öÌIhŽwíg·ŠJUäTß~~Šoâ=M-Âõ87‡L@„b\k,õüeôØ>[ç–Ç	\V,‚P¨³Ïl|J8;TTDÿ}Î/>ðNùŒ~¦dDà  ëÑf Ê %Ð#Žn¥Žá‰& –EKs+Ýl6™ ÌeæR›ÅTd*
+¡ 
+ü.=Mœí\Ú‚ 7²Úòé‡S¾ÚÕ7¨[˜Ï©“É‡æw•Q/™Pï¨]¾­­k÷²jmåLLN¨¯.nuD*m€á& ò-·ƒpH6ÙìÄ‚–fã4Ê”©ÄT\”c‡?‡óV|uô“«n¿Rí;õÔåËÌxøl6f° ögN±Ï’Sà /|+ëÝéiá€¤€çQ¿ŽÅôDƒNâ~ªRVLChñ½	‹5BzJê™"Ìt9œO«º0L~Ž4ÚT*³–:éŠÓ[ê8‹¿2þÍ<N	cõdhÆÚûxÞ‚Ý÷¯Þü…ƒ‰Î«>¿aÍ»çªdÿÖuë¶nY·ŽL¨ÛïÙÚ<uº4gôSëÔ4™8ýƒ™§Kf r5™€2ðÓSé"„´x[³Ñ4ÜÖ¶uÓ&Õ%ÉU.-[@ã¼ÌóÙ@/šµIu.d¡"}D®>å.ó:Ì†[óK=÷ÿO¤»cu«C¼kÚ1™Y>Çþ`‹dBcF‹£ð[E›]ÑáÈoìêóE7]V«¾_€ì%þZ@p˜I»œÈšTµ›ðåTáhlVL´™Aôc‰ö¸ŸRt¥bìVS>Ï‚9YzH×†êjmgö7uu–rŒ^¬—ït8ÂËövwï]v8î4–†™Ÿ™¤– ì¨í–—G{k2e;“C™WÑãäÛ NÂ! p£=ÿm~æd÷ÿÖ)ï¯™°3±¤0ÀdåŒ»©c~¿ßÃ”©µÚŸy}‰4ý3Í òWb!='Ë·ß^Õ$ŠMUÅÅÙÒ~SE“¿¸ØßT!6ùív Ê¼’ù¹Ž½ôÙlMx’›¶HC -€š0/¬Ú‚’á-¨ºš}0W©ßÅeìÁ	Ü—Ìzä"K‘Ýfã8žÏy#{9æx£ÔêåFF_dØ>}¬¬,¶~þvC‘ž1._W}K½ökE±À'G^úÕïøý/_IòBq…õõZÊPZý.FgõR}^occ4šó~¾0nŒ6!Ö‹`ÜÞµ>V^[ßµÝ(Lõ‚®žîå—¿?pàw¿šî]€Ðcê'ðÓ™Gr’EHÝK +Yöœl~Úî«++­õÚlÞÚÒ²:ŸýW¥µ›¦;ëhY—ÉLç9Ý†“{iŽ˜ ÙÎüKÉvZ­ü•n«Ë*Û™Ý:g2™é,¤Ûp2@[åé/”ÆæYƒ™KÏGbä÷–—–Ø‹
+u
+ã0ïf2ÓyA·áävÚ6Õ°wÍ
+œHß›ÊþQ¿è›ô/ÐÈÓ|~äyV&0ÈVh£šÊÌ¹'#ô}'À»eèèrÈd¦sgnÃÉô­r€wÍ¡!Tl+*D&Tà*âJiSY0·ád7mþ’Ö-±"lq<ûÁdÃä F‘ê`£Üè‘è¬XÌF=
+à€A›•©”Ûp2Jy¬ Ù¨ BlÉß6%q¢6;S"·ád;å` <Vò·ÎUù1’ƒþHU¤¢Ìn-*Ì3 öégxb·dy·Æ“„^ÎxÙgA/Ã8ûüûY<ÖÛ3=‡ÑõNgIäi\Ïã·G)~?¯Ó¡ÖL½e@:=âAÇ¯œzÿ"ï¤R1‘ŽzYO÷¼öhÃù£ÏÏŽ~*[å6œl£32
+ðWe­lVŒJVÑ&æ[8Mó¦rLnÃÉƒ´— 4×Ä#*Ê1Ë”ü}rM¥N„$—3XDäðûÜº2ÊíTîÇm8I(·7Ð,‰»@H"ešµSvOv„àFvj½PÍ>€Ç<>óaO™1ÀÃ­äµ}[vºÜQˆ“ŽŒeØÍÓTg?OÅì~Bm­õaÙ÷Ç‘y„ê"C™æÕÏ ”ElÇ`²€) ß çÏþ5ÌG`/Ó
+ÿu¡,°yÔ–¿;pª&¡,ý&ˆL·§võýyºÏºNÑÓø÷†‡ö÷Ûç?"0‹ mºÞÿÖý‘ïNý…«YøGvÐ¿_ä§PJKæZØÀêÀzö2éÌëZý»—¶n.Lký½As'¹{‚}Œd3”1»à yv2 ×ú;×1«è‰\Ž¶ö‘rzÀn„VæjØ¥µ÷[håœ°›ëÕ|°Gá yƒîõ³Àq°Ÿœ¦»Ç,OÃáwã7À!,Áþ¿dld[æ•K¡ÃÿWá‚ô_Òö,ÌÂ»³=ö÷æafafafafafafafafaþþ@s4ïIó9œ3\J~j.3óvK˜™ü á¯ÉAÎÂçæ}?ðþ/1Ï|)0•‹þ°å¤gá¯ƒ™9ý¤¿à»YøËaö[‹Y˜… ß±ü½y˜…Y˜…°Oü_Žk?,
+endstream
+endobj
+
+153 0 obj
+<</Type/FontDescriptor/FontName/BAAAAA+Carlito-Bold/Flags 4/Ascent 952.14846/Descent -268.5547/StemV 68.84766/CapHeight -648.4375/ItalicAngle 0/FontBBox[-501.46485 -272.46095 1164.5508 1019.53128]/FontFile2 152 0 R>>
+endobj
+
+154 0 obj
+<</Type/Font/Subtype/CIDFontType2/FontDescriptor 153 0 R/BaseFont/BAAAAA+Carlito-Bold/CIDToGIDMap/Identity/CIDSystemInfo<</Registry(Adobe)/Ordering(Identity)/Supplement 0>>/W[0[506.83595 0 226.07422]243[672.85159 0 481.9336 0 562.9883 628.90628 0 0 0 629.8828 547.3633 0 723.6328]271[532.22659 0 494.6289 0 0 582.03128 736.8164 426.7578 556.6406 494.6289 525.8789 0 713.3789 545.41018 0 0 534.1797 389.64845 0 675.29299 562.0117 0 488.28126 763.1836 789.0625 0 711.91409 494.6289 0 0 752.9297 498.04689]313[275.8789]326[429.6875]336 337 311.52345 1647[560.5469]1656[529.2969]1719[630.8594]1798[874.02346]1824[676.26956]1855[532.22659]1963[493.65235]1995[418.45704]2014 2016 503.41798 2148[537.59768]2176[536.6211]2278[473.6328]2505[556.6406]]/DW 0>>
+endobj
+
+155 0 obj
+<</Filter/FlateDecode/Length 445>>
+stream
+xœ]“Í®›0…÷<…—÷.®°ù“Rb‚Ä¢?*½@`’"59d‘·¯˜ã¦R }ã™ã9;¶]Ó¹yñw¿Œ=mâ2»ÉÓ}yø‘Ä™®³‹”Ó<nø?Þ†5Šm×ôÏûF·Î]–¨ª„ˆÐu¾oþ)ÞÓr¦÷(þæ'ò³»Š·OÛ¿GqÿX×ßt#·	Õµ˜èÅöË°~n$b.ûè&rÛ¼=?>mÿ/ãçs%¡™º—‰îë0’Ü•¢JJ)kQµmÛÖ¹é¿u]¢ì|žÓu-*)µ¬wj“Œ2 ”ƒ,¨5L:µ ®S”(&¥@d@ÈT!“5•–L™Zƒ©Ñ™É˜’’»NL&ƒVÉ2h*VÉòq/Ù1ÇZ³S.3e
+»«Sñ¹ä‡#úYaÍ¼9a-e:A%åµ"nY³(‚?V)NØÝð	–¶DfÉcó)þNë5Ý–È®ü+ž“R0—àˆT`Ð™G1ÊÄâhQ®QnrKl„cÃ®TÊ®Tª0„"@ËûÜŸÊë~ïÉmüžøNï·yvôzrë²îUû÷ì‹ç¡
+endstream
+endobj
+
+xref
+0 156
+0000000000 65535 f 
+0000000042 00000 n 
+0000000299 00000 n 
+0000000871 00000 n 
+0000000907 00000 n 
+0000001047 00000 n 
+0000001184 00000 n 
+0000001797 00000 n 
+0000002410 00000 n 
+0000003575 00000 n 
+0000004188 00000 n 
+0000004805 00000 n 
+0000005902 00000 n 
+0000006516 00000 n 
+0000007133 00000 n 
+0000008230 00000 n 
+0000008843 00000 n 
+0000009460 00000 n 
+0000010079 00000 n 
+0000010701 00000 n 
+0000011314 00000 n 
+0000011928 00000 n 
+0000012541 00000 n 
+0000013160 00000 n 
+0000013774 00000 n 
+0000014393 00000 n 
+0000015018 00000 n 
+0000015637 00000 n 
+0000016251 00000 n 
+0000016870 00000 n 
+0000017489 00000 n 
+0000018112 00000 n 
+0000018731 00000 n 
+0000019355 00000 n 
+0000020526 00000 n 
+0000021145 00000 n 
+0000021764 00000 n 
+0000022381 00000 n 
+0000023000 00000 n 
+0000023619 00000 n 
+0000024243 00000 n 
+0000024868 00000 n 
+0000025489 00000 n 
+0000026108 00000 n 
+0000026729 00000 n 
+0000027348 00000 n 
+0000027971 00000 n 
+0000028590 00000 n 
+0000029217 00000 n 
+0000029836 00000 n 
+0000030463 00000 n 
+0000031082 00000 n 
+0000031705 00000 n 
+0000032324 00000 n 
+0000032944 00000 n 
+0000033567 00000 n 
+0000034188 00000 n 
+0000034807 00000 n 
+0000035428 00000 n 
+0000046259 00000 n 
+0000046825 00000 n 
+0000047442 00000 n 
+0000048061 00000 n 
+0000048676 00000 n 
+0000049294 00000 n 
+0000049909 00000 n 
+0000050527 00000 n 
+0000051144 00000 n 
+0000051960 00000 n 
+0000052577 00000 n 
+0000053396 00000 n 
+0000054012 00000 n 
+0000054631 00000 n 
+0000055461 00000 n 
+0000056077 00000 n 
+0000056694 00000 n 
+0000057317 00000 n 
+0000057939 00000 n 
+0000058558 00000 n 
+0000059375 00000 n 
+0000059993 00000 n 
+0000060612 00000 n 
+0000061434 00000 n 
+0000062055 00000 n 
+0000062673 00000 n 
+0000063293 00000 n 
+0000063917 00000 n 
+0000064542 00000 n 
+0000065361 00000 n 
+0000065987 00000 n 
+0000066607 00000 n 
+0000067226 00000 n 
+0000068056 00000 n 
+0000068673 00000 n 
+0000069300 00000 n 
+0000070113 00000 n 
+0000070735 00000 n 
+0000071360 00000 n 
+0000072190 00000 n 
+0000072812 00000 n 
+0000073435 00000 n 
+0000074061 00000 n 
+0000074684 00000 n 
+0000075304 00000 n 
+0000076122 00000 n 
+0000076747 00000 n 
+0000077373 00000 n 
+0000078000 00000 n 
+0000078626 00000 n 
+0000079457 00000 n 
+0000085490 00000 n 
+0000085977 00000 n 
+0000086595 00000 n 
+0000087215 00000 n 
+0000087831 00000 n 
+0000088450 00000 n 
+0000089066 00000 n 
+0000089688 00000 n 
+0000090316 00000 n 
+0000091133 00000 n 
+0000091755 00000 n 
+0000092372 00000 n 
+0000092990 00000 n 
+0000093612 00000 n 
+0000094443 00000 n 
+0000095060 00000 n 
+0000095678 00000 n 
+0000096304 00000 n 
+0000096927 00000 n 
+0000097547 00000 n 
+0000098365 00000 n 
+0000098981 00000 n 
+0000099600 00000 n 
+0000100220 00000 n 
+0000101034 00000 n 
+0000101652 00000 n 
+0000102481 00000 n 
+0000103106 00000 n 
+0000103732 00000 n 
+0000104360 00000 n 
+0000104985 00000 n 
+0000105604 00000 n 
+0000106417 00000 n 
+0000107040 00000 n 
+0000107663 00000 n 
+0000108494 00000 n 
+0000112895 00000 n 
+0000112964 00000 n 
+0000113080 00000 n 
+0000123078 00000 n 
+0000123317 00000 n 
+0000124191 00000 n 
+0000124750 00000 n 
+0000133721 00000 n 
+0000133956 00000 n 
+0000134724 00000 n 
+
+trailer
+<</Size 156/Info 1 0 R/Root 147 0 R/ID[<C28043C294C285C392C287C28476C3AA><16EAA97657CD24DA6D3D47BDB503D108>]>>
+startxref
+135240
+%%EOF
